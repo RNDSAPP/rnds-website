@@ -558,3 +558,18 @@ ul, ol { list-style: none; }
   .tm__presets::-webkit-scrollbar { display: none; }
   .tm__presets button { flex: none; scroll-snap-align: start; }
 }
+
+/* Galerie de deux captures */
+.galerie--2 { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
+.galerie--2 .iphone { --w: 340px; }
+/* Sparring compté : suite du timer, sur le même fond */
+.sec--suite { padding-top: 0; }
+@media (max-width: 1080px) {
+  .galerie--2 { grid-template-columns: repeat(2, 72vw); max-width: none; }
+}
+@media (max-width: 560px) {
+  .galerie--2 { grid-template-columns: repeat(2, 78vw); }
+}
+@media (min-width: 1081px) {
+  .galerie--2 { margin-left: auto; margin-right: auto; }
+}
