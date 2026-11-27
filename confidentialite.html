@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="RNDS, round après round. Le timer des sports de combat sur iPhone, avec son cadran rouge à 60 graduations.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://rnds.app/img/og.jpg">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#f2eae3">
   <link rel="canonical" href="https://rnds.app/confidentialite.html">
   <link rel="alternate" hreflang="fr" href="https://rnds.app/confidentialite.html">
   <link rel="alternate" hreflang="en" href="https://rnds.app/en/privacy.html">
@@ -28,78 +28,105 @@
   <link rel="icon" href="img/favicon.png" type="image/png" sizes="64x64">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="r" viewBox="0 0 128 128"><path d="M40.5 28H76.1L87.5 44.6V55.8L78.1 65.5L87.5 79.2V98H76.8V80.9L67.3 67.2H57.4L51.2 63.3V98H40.5V28ZM51.2 37.9V57.2H72.5L76.8 52.8V46.6L70.8 37.9H51.2Z" fill="currentColor"/></symbol>
   <symbol id="mot" viewBox="20.2 48.8 88 29.9"><path d="M20.2667 48.8267H35.456L40.32 55.9093V60.688L36.3094 64.8267L40.32 70.672V78.6933H35.7547V71.3973L31.7013 65.552H27.4773L24.832 63.888V78.6933H20.2667V48.8267ZM24.832 53.0507V61.2853H33.92L35.7547 59.408V56.7627L33.1947 53.0507H24.832ZM58.3514 48.8267H62.9167V78.6933H58.3514V68.624L48.2394 53.648H47.4713V78.6933H42.906V48.8267H50.5007L58.3514 60.944V48.8267ZM65.8867 48.8267H79.924L85.94 57.7867V74.8107L82.228 78.6933H65.8867V48.8267ZM70.452 53.0507V74.4693H80.3507L81.3747 73.4453V58.5973L77.62 53.0507H70.452ZM91.8967 48.8267H104.526L107.257 52.9653L104.185 55.952L102.222 53.0507H93.646L92.7074 54.0747V59.2373L94.158 61.2853H104.91L108.195 66.2347V75.2373L104.867 78.6933H90.2754L87.9714 75.408L90.9154 72.336L92.494 74.4693H102.947L103.63 73.9147V66.96L102.606 65.552H91.854L88.142 60.048V52.752L91.8967 48.8267Z" fill="currentColor"/></symbol>
-  <symbol id="fleche" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="fleche" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="etoile" viewBox="0 0 16 16"><path d="M8 1.6l1.9 4.1 4.5.5-3.4 3 1 4.4L8 11.3l-4 2.3 1-4.4-3.4-3 4.5-.5z" fill="currentColor"/></symbol>
 </svg>
 
-<header class="header is-solid">
-  <div class="wrap">
-    <a class="logo" href="./" aria-label="RNDS, accueil">
-      <svg class="logo__mot" aria-hidden="true"><use href="#mot"/></svg>
-    </a>
-    <div class="header__droite">
-      <a class="langue" href="en/privacy.html" hreflang="en" lang="en" title="English version">EN</a>
-      <a class="btn btn--ligne btn--petit" href="./">Retour au site</a>
-    </div>
-  </div>
+<header class="nav" id="nav">
+  <a class="nav__logo" href="/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+  <nav class="nav__liens" aria-label="Sections">
+    <a href="/#appli">L’app</a>
+    <a href="/#camp">Camp</a>
+    <a href="/#avis">Avis</a>
+    <a href="/support.html">Support</a>
+  </nav>
+  <a class="nav__langue" href="/en/privacy.html" hreflang="en" lang="en" title="English version">EN</a>
+  <a class="pilule pilule--noire nav__cta" href="https://apps.apple.com/app/rnds/id6819875092">Télécharger</a>
 </header>
 
 <main id="contenu">
-  <section class="info-tete">
-    <div class="wrap">
-      <p class="label">Vie privée</p>
-      <h1 class="titre t-l">Confidentialité</h1>
-        <p class="label">Dernière mise à jour&nbsp;: 27&nbsp;novembre 2026</p>
+  <section class="page-tete">
+    <div class="enveloppe">
+      <h1 class="titre titre--l">Confidentialité <span>Ce que RNDS fait de tes données.</span></h1>
+      <p class="page-tete__date">Dernière mise à jour&nbsp;: 27&nbsp;novembre 2026</p>
     </div>
   </section>
-  <div class="wrap info">
-    <nav class="info__nav" aria-label="Informations">
-        <a href="support.html">Support</a>
-        <a href="confidentialite.html" aria-current="page">Confidentialité</a>
-        <a href="conditions.html">Conditions d’utilisation</a>
-        <a href="mentions-legales.html">Mentions légales</a>
+  <div class="enveloppe page">
+    <nav class="page__nav" aria-label="Informations">
+      <a href="/support.html">Support</a>
+      <a href="/confidentialite.html" aria-current="page">Confidentialité</a>
+      <a href="/conditions.html">Conditions d’utilisation</a>
+      <a href="/mentions-legales.html">Mentions légales</a>
     </nav>
-    <div class="info__corps">
-      <section><h2>En bref</h2><div><p>Ton journal complet reste sur ton téléphone, avec une copie privée en ligne que toi seul peux voir (pour le retrouver après une déconnexion ou sur un nouvel iPhone). Seul ce qui sert au social est visible des autres&nbsp;: ton profil public, tes séances des 30 derniers jours (sauf celles que tu masques), tes amis, likes et commentaires. Tes données de santé ne partent en ligne que si tu l’autorises. RNDS ne vend pas tes données, n’affiche pas de publicité et n’utilise aucun outil de suivi publicitaire ni d’analyse.</p></div></section>
+    <div class="page__corps">
+      <section><h2>En bref</h2><div><p>Ton journal complet reste sur ton téléphone, avec une copie privée en ligne que toi seul peux voir (pour le retrouver après une déconnexion ou sur un nouvel iPhone). Seul ce qui sert au social est visible des autres&nbsp;: ton profil public, tes séances des 30 derniers jours (sauf celles que tu masques), tes amis, Respects (likes) et commentaires. Tes données de santé ne partent en ligne que si tu l’autorises. RNDS ne vend pas tes données, n’affiche pas de publicité et n’utilise aucun outil de suivi publicitaire ni d’analyse.</p></div></section>
       <section><h2>Qui s’occupe de tes données</h2><div><p>Le responsable du traitement est Marc Bouraoui, entrepreneur individuel (micro-entreprise) basé à Lyon, France, RCS Lyon 921&#8239;151&#8239;726. Pour toute question sur tes données ou pour exercer tes droits, écris à <a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a>.</p></div></section>
       <section><h2>Données enregistrées sur ton téléphone</h2><div><p>Prénom, discipline, niveau, salle choisie, séances (date, rounds, durées, type, ressenti, photo facultative), sommeil, repas, poids et réglages. Elles servent au fonctionnement de l’app (base légale&nbsp;: le contrat, c’est-à-dire les conditions d’utilisation) et restent sur ton téléphone tant que tu ne les supprimes pas. Tu peux les exporter (fichier CSV) ou les supprimer à tout moment dans Réglages › Données.</p></div></section>
       <section><h2>Apple Santé</h2><div><p>Avec ton accord, RNDS enregistre dans Santé tes séances comme entraînements (avec fréquence cardiaque, calories et parcours de tes runs), tes repas, ton eau et ton poids. Les nuits estimées sans montre ne sont écrites dans Santé qu’après ta confirmation. RNDS lit dans Santé ta fréquence cardiaque, tes calories, tes pas, ta distance, ton sommeil, ton poids et ta date de naissance (pour estimer ta fréquence cardiaque maximale), afin de les afficher dans l’app. Base légale&nbsp;: ton consentement explicite, donné dans la fenêtre d’autorisation de Santé. Tu peux le retirer à tout moment dans Réglages › Santé › Accès des apps. Ces données restent sur ton téléphone&nbsp;: elles ne sont jamais vendues ni utilisées pour de la publicité, et elles ne partent en ligne que dans les deux cas que tu choisis, décrits plus bas (sauvegarde et publications).</p></div></section>
       <section><h2>Apple Watch et capteurs</h2><div><p>L’app montre mesure ta fréquence cardiaque et tes calories pendant la séance et les transmet à ton iPhone. Les capteurs cardio Bluetooth envoient ta fréquence cardiaque directement à ton iPhone, sans passer par nos serveurs.</p></div></section>
-      <section><h2>Localisation</h2><div><p>Ta position GPS n’est utilisée que pendant un run, écran verrouillé compris, pour mesurer ta distance, ton allure et ton parcours. Le parcours reste sur ton téléphone et dans Santé. Il n’est envoyé sur nos serveurs que si tu actives «&nbsp;Partager le tracé de mes runs&nbsp;» (Réglages › Confidentialité, coupé par défaut)&nbsp;: il accompagne alors la séance que tu publies, et seules les personnes qui te suivent le voient, pendant 30&nbsp;jours. En dehors de ce partage que tu choisis, ta position n’est jamais envoyée sur nos serveurs.</p><p>Quand tu cherches une salle et que la localisation est déjà autorisée, une position approximative (une zone d’environ 30&nbsp;km) est transmise à Plans d’Apple pour te proposer les salles proches. Seules la ville que tu saisis et le pays que tu choisis (ou celui du téléphone) apparaissent sur ton profil.</p></div></section>
-      <section><h2>Compte en ligne</h2><div><p>Au premier lancement, RNDS crée un compte anonyme pour réserver ton pseudo. Pour utiliser le fil Social, tu dois ajouter ton adresse e-mail, confirmée par un code (sans mot de passe), ou te connecter avec Apple. Ton compte sert à faire fonctionner le social et à retrouver ton compte sur un nouvel iPhone. Ton e-mail n’est jamais affiché aux autres membres ni utilisé pour de la publicité&#8239;; RNDS peut s’en servir pour t’écrire au sujet de ton compte. Base légale&nbsp;: le contrat. Durée&nbsp;: jusqu’à la suppression de ton compte (Réglages › Données › Supprimer mon compte). Les comptes anonymes inutilisés, sans pseudo, sont effacés après 30&nbsp;jours.</p></div></section>
+      <section><h2>Localisation et capteurs</h2><div><p>Avec ton autorisation («&nbsp;pendant l’utilisation de l’app&nbsp;»), RNDS utilise ta position&nbsp;:</p><p>•&nbsp;pendant un run, pour mesurer ton parcours, la distance et l’allure, y compris écran verrouillé&#8239;; le tracé est gardé sur ton téléphone et, si tu l’autorises, dans Santé. Il n’est envoyé sur nos serveurs que si tu actives «&nbsp;Partager le tracé de mes runs&nbsp;» (Réglages › Confidentialité, coupé par défaut)&nbsp;: il accompagne alors la séance que tu publies, et seules les personnes qui te suivent le voient, pendant 30&nbsp;jours&#8239;;<br>•&nbsp;à la fin d’une séance ou d’un run, pour afficher la ville sur tes stories&nbsp;: ta position est convertie en nom de ville par Plans d’Apple, et seule la ville est gardée, sur ton téléphone (aucune coordonnée pour une séance au timer). Tu peux couper cette fonction dans Réglages › Confidentialité › «&nbsp;Ville sur mes stories&nbsp;»&#8239;;<br>•&nbsp;quand tu cherches ta salle, pour proposer les salles proches de toi (position approximative, une zone d’environ 30&nbsp;km, envoyée à Plans d’Apple pour la recherche). Seules la ville que tu saisis et le pays que tu choisis apparaissent sur ton profil.</p><p>En dehors de ce partage que tu choisis, ta position n’est jamais envoyée sur nos serveurs. Les capteurs de mouvement de ton iPhone servent à estimer ton sommeil sans montre&#8239;; ces mesures restent sur ton téléphone. Les photos de repas sont analysées sur ton iPhone pour reconnaître les aliments&nbsp;: elles ne sont pas envoyées en ligne pour cela. Base légale&nbsp;: ton consentement, donné dans les fenêtres d’autorisation d’iOS&#8239;; tu peux le retirer à tout moment dans Réglages › Confidentialité et sécurité d’iOS.</p></div></section>
+      <section><h2>Compte en ligne</h2><div><p>À l’inscription, quand tu choisis ton pseudo, RNDS crée un compte anonyme pour le réserver. Le timer et le journal marchent sans e-mail. Pour utiliser le fil Social, tu dois ajouter ton adresse e-mail, confirmée par un code (sans mot de passe), ou te connecter avec Apple. Ton compte sert à faire fonctionner le social et à retrouver ton compte sur un nouvel iPhone. Ton e-mail n’est jamais affiché aux autres utilisateurs ni utilisé pour de la publicité&#8239;; RNDS peut s’en servir pour t’écrire au sujet de ton compte. Base légale&nbsp;: le contrat. Durée&nbsp;: jusqu’à la suppression de ton compte (Réglages › Supprimer mon compte). Les comptes anonymes inutilisés, sans pseudo, sont effacés après 30&nbsp;jours.</p></div></section>
       <section><h2>Connexion avec Apple</h2><div><p>Si tu choisis Apple, RNDS reçoit un identifiant fourni par Apple, ton prénom si tu le partages et l’adresse e-mail que tu choisis de partager (tu peux la masquer&nbsp;: Apple crée alors une adresse relais). RNDS ne reçoit jamais ton mot de passe. La liaison est supprimée avec ton compte, et l’accès de RNDS est alors révoqué auprès d’Apple.</p></div></section>
-      <section><h2>Profil public et fil</h2><div><p>Sont visibles des autres membres&nbsp;: pseudo, prénom, bio, discipline, niveau, salle, ville, pays, photo de profil, stats (rounds, série, record), séances des 30 derniers jours non masquées (rounds, durée, distance, ressenti, photo, partenaires, et le tracé du run si tu l’as autorisé), amis, likes et commentaires. Base légale&nbsp;: le contrat. Les séances quittent le fil après 30&nbsp;jours&#8239;; le reste est supprimé avec ton compte. Les notifications sont effacées après 60&nbsp;jours.</p></div></section>
-      <section><h2>Cardio sur tes publications</h2><div><p>Seulement si tu actives «&nbsp;Cardio et calories sur mes publications&nbsp;» (Réglages › Profil, coupé par défaut), la fréquence cardiaque moyenne et maximale, les calories et les pas de tes séances publiées sont visibles par les personnes qui te suivent. Base légale&nbsp;: ton consentement explicite. Tu peux le retirer à tout moment en coupant ce réglage.</p></div></section>
+      <section><h2>Profil public et fil</h2><div><p>Sont visibles des autres membres&nbsp;: pseudo, prénom, bio, discipline, niveau, salle, ville, pays, photo de profil, stats (rounds, série, record), séances des 30 derniers jours non masquées (rounds, durée, distance, ressenti, photo, partenaires, et le tracé du run si tu l’as autorisé), amis, Respects et commentaires. Base légale&nbsp;: le contrat. Les séances quittent le fil après 30&nbsp;jours&#8239;; le reste est supprimé avec ton compte. Les notifications sont effacées après 60&nbsp;jours.</p></div></section>
+      <section><h2>Cardio sur tes publications</h2><div><p>Tant que «&nbsp;Cardio et calories sur mes publications&nbsp;» est activé (Réglages › Confidentialité, activé par défaut), la fréquence cardiaque moyenne et maximale, les calories et les pas de tes séances publiées sont visibles par les personnes qui te suivent. Tu peux couper ce réglage à tout moment, et masquer une séance précise. Base légale&nbsp;: ton consentement, que tu peux retirer à tout moment en coupant ce réglage.</p></div></section>
       <section><h2>Sauvegarde de ton journal</h2><div><p>Pour que tes séances ne disparaissent pas (déconnexion, changement de compte, réinstallation, nouvel iPhone), RNDS garde une copie privée de ton journal chez Supabase&nbsp;: chiffres de chaque séance (date, type, rounds, durées, distance, ressenti, partenaires). Les photos et le tracé GPS n’y sont jamais. Base légale&nbsp;: le contrat (c’est un service que tu utilises). Ton cardio et tes calories n’y sont ajoutés que si tu actives «&nbsp;Sauvegarder aussi mon cardio et mes calories&nbsp;» (Réglages › Données, coupé par défaut). Base légale&nbsp;: ton consentement explicite. Si tu coupes ce réglage, ces données sont retirées de la sauvegarde. Cette copie n’est visible que par toi et elle est supprimée avec ton compte ou quand tu réinitialises l’app.</p></div></section>
       <section><h2>Photos</h2><div><p>Ta photo de profil et la photo d’une séance publiée sont envoyées en ligne pour être vues dans le fil. Une séance masquée garde sa photo sur ton téléphone. RNDS demande l’accès en écriture à ta pellicule uniquement pour y enregistrer tes cartes story.</p></div></section>
       <section><h2>Partage des stories</h2><div><p>Quand tu partages une story, l’image est transmise à l’app que tu choisis, depuis ton téléphone. Son traitement relève alors de la politique de confidentialité de cette app.</p></div></section>
+      <section><h2>Corner (récompenses)</h2><div><p>Après chaque séance, RNDS envoie au serveur seulement ses chiffres (distance, durées, nombre de rounds), même pour une séance masquée, pour vérifier si tu débloques une récompense. Rien n’est publié. Les commerces partenaires ne reçoivent aucune information personnelle&nbsp;: au moment de valider ton code, ils voient seulement le nom de la récompense et si le code est valide.</p></div></section>
       <section><h2>Modération et sécurité</h2><div><p>Pour protéger la communauté, un filtre automatique refuse les mots injurieux (pseudo, prénom, bio, commentaires, textes des stories, nom de salle). Quand tu signales un contenu, l’équipe RNDS reçoit une copie du contenu visé, le pseudo de son auteur et la raison choisie. Un contenu signalé par plusieurs personnes est masqué automatiquement en attendant notre décision, et chaque signalement est examiné sous 24&nbsp;h. Les signalements sont gardés 12&nbsp;mois après leur traitement. Les personnes que tu bloques ne voient plus tes publications. Notre hébergeur garde aussi, pour la sécurité, des journaux techniques (adresse IP, type d’appareil) pendant une courte durée fixée par Supabase. Base légale&nbsp;: notre intérêt légitime à assurer la sécurité du service, et nos obligations légales.</p></div></section>
       <section><h2>Ce site web</h2><div><p>Ce site ne dépose aucun cookie, ne mesure pas l’audience et charge ses polices depuis son propre serveur. Son hébergeur (GitHub Pages) peut conserver des journaux techniques (adresse IP, date, page demandée) pour assurer la sécurité du service.</p><p>Si tu nous écris, par exemple pour une question sur l’app, ton adresse e-mail sert seulement à te répondre. Elle n’est jamais partagée.</p></div></section>
       <section><h2>Fight Night (pronostics)</h2><div><p>Quand tu participes à Fight Night, RNDS enregistre sur nos serveurs tes pronostics (combattant choisi, méthode, mise en points), ton solde et l’historique de tes points, et les ligues privées que tu crées ou rejoins (nom, membres). Ton nom d’athlète, ton score du mois et ton taux de bons pronos peuvent apparaître dans les classements (tes potes, ta salle, ton pays)&#8239;; tes pronostics en cours ne sont visibles de personne, et ceux d’un combat terminé le sont des autres participants. Les points n’ont aucune valeur&nbsp;: ils ne s’achètent pas, ne se vendent pas et ne se retirent pas. Les notifications de combats sont programmées sur ton téléphone et se coupent dans Réglages › Notifications. Tout est supprimé avec ton compte. Base légale&nbsp;: l’exécution du service que tu utilises.</p></div></section>
       <section><h2>Durées de conservation</h2><div><p>Compte, profil et interactions&nbsp;: jusqu’à la suppression de ton compte.<br>Comptes anonymes inutilisés, sans pseudo&nbsp;: 30&nbsp;jours.<br>Séances dans le fil&nbsp;: 30&nbsp;jours.<br>Notifications&nbsp;: 60&nbsp;jours.<br>Sauvegarde du journal&nbsp;: jusqu’à la suppression de ton compte ou la réinitialisation de l’app&#8239;; la partie cardio et calories, jusqu’à ce que tu coupes le réglage.<br>Signalements&nbsp;: 12&nbsp;mois après traitement.<br>E-mails envoyés au support&nbsp;: 2&nbsp;ans.<br>Journaux techniques&nbsp;: selon la durée fixée par Supabase.</p></div></section>
-      <section><h2>Rapports de plantage</h2><div><p>Si l’app plante ou se bloque, un rapport technique est envoyé à Sentry (Functional Software, Inc.), sur des serveurs en Allemagne&nbsp;: modèle d’iPhone, versions d’iOS et de l’app, langue, et l’endroit du code où le problème est arrivé. Il ne contient ni ton compte, ni ton e-mail, ni ton pseudo, ni ton adresse IP, ni tes séances, ni tes données de santé. Il sert seulement à corriger les bugs. Base légale&nbsp;: notre intérêt légitime à faire fonctionner l’app. Tu peux couper ces rapports dans Réglages › Données. Durée&nbsp;: 90&nbsp;jours au plus.</p></div></section>
-      <section><h2>Prestataires</h2><div><p>RNDS ne vend ni ne loue tes données. Seuls ces prestataires les traitent, pour notre compte&nbsp;:</p><p>•&nbsp;Supabase, Inc.&nbsp;: base de données, connexion et stockage des photos, sur des serveurs en Europe.<br>•&nbsp;Resend&nbsp;: envoi des e-mails contenant ton code de connexion (ton adresse e-mail seulement).<br>•&nbsp;Sentry (Functional Software, Inc.)&nbsp;: rapports de plantage sans donnée personnelle, sur des serveurs en Allemagne.<br>•&nbsp;Apple&nbsp;: connexion avec Apple, Santé (sur ton appareil), Apple Music et Plans (recherche de ta salle), selon la politique de confidentialité d’Apple.<br>•&nbsp;GitHub (GitHub Pages)&nbsp;: hébergement du site rnds.app, sans données de ton compte.<br>•&nbsp;OVH et Google (Gmail)&nbsp;: réception des e-mails que tu envoies au support.</p></div></section>
-      <section><h2>Transferts hors de l’Union européenne</h2><div><p>Supabase, Resend et Sentry sont des sociétés américaines. Même quand tes données sont stockées en Europe, elles peuvent être accessibles depuis les États-Unis (maintenance, support, envoi des e-mails). Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) et, à défaut, sur les clauses contractuelles types de la Commission européenne prévues dans les contrats de ces prestataires.</p></div></section>
-      <section><h2>Tes droits</h2><div><p>Conformément au RGPD, tu peux à tout moment&nbsp;:</p><p>•&nbsp;accéder à tes données et en obtenir une copie&#8239;;<br>•&nbsp;les faire corriger (la plupart se modifient directement dans l’app)&#8239;;<br>•&nbsp;les faire effacer (Réglages › Données › Supprimer mon compte)&#8239;;<br>•&nbsp;demander la limitation d’un traitement ou t’y opposer&#8239;;<br>•&nbsp;récupérer tes séances dans un format lisible (export CSV dans Réglages › Données)&#8239;;<br>•&nbsp;retirer ton consentement (Santé, cardio sur tes publications, cardio dans la sauvegarde), sans effet sur ce qui a été fait avant&#8239;;<br>•&nbsp;donner des directives sur le sort de tes données après ton décès.</p><p>Écris-nous à <a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a>&nbsp;: nous répondons sous un mois. Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (<a href="https://www.cnil.fr/fr/plaintes" rel="noopener">cnil.fr/fr/plaintes</a>).</p></div></section>
+      <section><h2>Rapports de plantage</h2><div><p>Si l’app plante ou se bloque, un rapport technique est envoyé à Google (Firebase Crashlytics)&nbsp;: modèle d’iPhone, versions d’iOS et de l’app, et l’endroit du code où le problème est arrivé, avec l’identifiant anonyme de ton compte RNDS et quelques repères (séance démarrée, séance sauvée). Il ne contient ni ton e-mail, ni ton pseudo, ni tes séances, ni tes photos, ni tes données de santé. Il sert seulement à corriger les bugs. Base légale&nbsp;: notre intérêt légitime à faire fonctionner l’app. Tu peux couper ces rapports dans Réglages › Données. Durée&nbsp;: 90&nbsp;jours au plus.</p></div></section>
+      <section><h2>Prestataires</h2><div><p>RNDS ne vend ni ne loue tes données. Seuls ces prestataires les traitent, pour notre compte&nbsp;:</p><p>•&nbsp;Supabase, Inc.&nbsp;: base de données, connexion et stockage des photos, sur des serveurs en Europe.<br>•&nbsp;Resend&nbsp;: envoi des e-mails contenant ton code de connexion (ton adresse e-mail seulement).<br>•&nbsp;Google (Firebase Crashlytics)&nbsp;: rapports de plantage, avec l’identifiant anonyme de ton compte et sans autre donnée personnelle.<br>•&nbsp;Apple&nbsp;: connexion avec Apple, Santé (sur ton appareil), Apple Music et Plans (recherche de ta salle), selon la politique de confidentialité d’Apple.<br>•&nbsp;GitHub (GitHub Pages)&nbsp;: hébergement du site rnds.app, sans données de ton compte.<br>•&nbsp;OVH et Google (Gmail)&nbsp;: réception des e-mails que tu envoies au support.</p></div></section>
+      <section><h2>Transferts hors de l’Union européenne</h2><div><p>Supabase, Resend et Google sont des sociétés américaines. Même quand tes données sont stockées en Europe, elles peuvent être accessibles depuis les États-Unis (maintenance, support, envoi des e-mails). Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) et, à défaut, sur les clauses contractuelles types de la Commission européenne prévues dans les contrats de ces prestataires.</p></div></section>
+      <section><h2>Tes droits</h2><div><p>Conformément au RGPD, tu peux à tout moment&nbsp;:</p><p>•&nbsp;accéder à tes données et en obtenir une copie&#8239;;<br>•&nbsp;les faire corriger (la plupart se modifient directement dans l’app)&#8239;;<br>•&nbsp;les faire effacer (Réglages › Supprimer mon compte)&#8239;;<br>•&nbsp;demander la limitation d’un traitement ou t’y opposer&#8239;;<br>•&nbsp;récupérer tes séances dans un format lisible (export CSV dans Réglages › Données)&#8239;;<br>•&nbsp;retirer ton consentement (Santé, cardio sur tes publications, cardio dans la sauvegarde), sans effet sur ce qui a été fait avant&#8239;;<br>•&nbsp;donner des directives sur le sort de tes données après ton décès.</p><p>Écris-nous à <a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a>&nbsp;: nous répondons sous un mois. Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (<a href="https://www.cnil.fr/fr/plaintes" rel="noopener">cnil.fr/fr/plaintes</a>).</p></div></section>
       <section><h2>Sécurité</h2><div><p>Les échanges avec nos serveurs sont chiffrés (HTTPS). Chaque compte n’accède qu’à ses propres données privées (règles de sécurité de la base de données). Ta session est gardée dans le trousseau de ton iPhone. Si une fuite de données présentait un risque pour toi, nous préviendrions la CNIL et, si besoin, toi-même.</p></div></section>
       <section><h2>Mineurs</h2><div><p>RNDS est réservée aux personnes de 15&nbsp;ans et plus. Entre 13 et 15&nbsp;ans, l’accord d’un parent ou du titulaire de l’autorité parentale est nécessaire pour créer un compte et publier dans le fil.</p></div></section>
       <section><h2>Modifications</h2><div><p>Cette politique peut évoluer avec l’app. En cas de changement important, nous te prévenons dans l’app. Dernière mise à jour&nbsp;: 27&nbsp;novembre 2026</p></div></section>
-    
     </div>
   </div>
 </main>
 
-<footer class="info-pied">
-  <div class="wrap">
-    <span>© 2026 RNDS. <a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></span>
-    <nav aria-label="Pied de page"><a href="support.html">Support</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions</a><a href="mentions-legales.html">Mentions légales</a></nav>
+<footer class="pied">
+  <div class="enveloppe">
+    <div class="pied__haut">
+      <div class="pied__marque">
+        <a class="nav__logo" href="/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+        <p>Une app de sports de combat faite à Lyon.</p>
+      </div>
+      <div class="pied__cols">
+        <div>
+          <p class="pied__titre">L’app</p>
+          <ul><li><a href="/#appli">Timer</a></li><li><a href="/#salle">Sparring</a></li><li><a href="/#camp">Camp</a></li><li><a href="/#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li></ul>
+        </div>
+        <div>
+          <p class="pied__titre">Infos</p>
+          <ul><li><a href="/support.html">Support</a></li><li><a href="/confidentialite.html">Confidentialité</a></li><li><a href="/conditions.html">Conditions</a></li><li><a href="/mentions-legales.html">Mentions légales</a></li><li><a href="/en/privacy.html" hreflang="en" lang="en">English version</a></li></ul>
+        </div>
+        <div>
+          <p class="pied__titre">Contact</p>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="pied__marques pied__marques--seul">Apple, le logo Apple, Apple Watch, iPhone et Santé sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc.</p>
+    <div class="pied__bas">
+      <span>© 2026 RNDS. Ce site n’utilise aucun cookie.</span>
+      <span>À Lyon, il est <span class="heure" id="heure">--<i>:</i>--</span>.</span>
+    </div>
   </div>
+  <p class="pied__geant" aria-hidden="true">Round après round.</p>
 </footer>
+
+<script src="/js/site.js" defer></script>
 </body>
 </html>
