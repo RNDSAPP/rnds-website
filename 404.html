@@ -1,23 +1,23 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>RNDS · Round après round</title>
-  <meta name="description" content="L’app des sports de combat qui chronomètre tes rounds et garde chacune de tes séances. Sur iPhone et Apple Watch.">
+  <title>RNDS · Round after round</title>
+  <meta name="description" content="The combat sports app that times your rounds and keeps every session. On iPhone and Apple Watch.">
   <meta property="og:site_name" content="RNDS">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="RNDS · Round après round">
-  <meta property="og:description" content="L’app des sports de combat qui chronomètre tes rounds et garde chacune de tes séances. Sur iPhone et Apple Watch.">
-  <meta property="og:image" content="https://rnds.app/img/og.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="RNDS · Round after round">
+  <meta property="og:description" content="The combat sports app that times your rounds and keeps every session. On iPhone and Apple Watch.">
+  <meta property="og:image" content="https://rnds.app/img/og-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="RNDS, round après round. Le timer des sports de combat sur iPhone, avec son cadran rouge à 60 graduations.">
+  <meta property="og:image:alt" content="RNDS, round after round. The combat sports timer on iPhone, with its red 60-tick dial.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://rnds.app/img/og.jpg">
+  <meta name="twitter:image" content="https://rnds.app/img/og-en.jpg">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#f2eae3">
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#contenu">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mot" viewBox="20.2 48.8 88 29.9"><path d="M20.2667 48.8267H35.456L40.32 55.9093V60.688L36.3094 64.8267L40.32 70.672V78.6933H35.7547V71.3973L31.7013 65.552H27.4773L24.832 63.888V78.6933H20.2667V48.8267ZM24.832 53.0507V61.2853H33.92L35.7547 59.408V56.7627L33.1947 53.0507H24.832ZM58.3514 48.8267H62.9167V78.6933H58.3514V68.624L48.2394 53.648H47.4713V78.6933H42.906V48.8267H50.5007L58.3514 60.944V48.8267ZM65.8867 48.8267H79.924L85.94 57.7867V74.8107L82.228 78.6933H65.8867V48.8267ZM70.452 53.0507V74.4693H80.3507L81.3747 73.4453V58.5973L77.62 53.0507H70.452ZM91.8967 48.8267H104.526L107.257 52.9653L104.185 55.952L102.222 53.0507H93.646L92.7074 54.0747V59.2373L94.158 61.2853H104.91L108.195 66.2347V75.2373L104.867 78.6933H90.2754L87.9714 75.408L90.9154 72.336L92.494 74.4693H102.947L103.63 73.9147V66.96L102.606 65.552H91.854L88.142 60.048V52.752L91.8967 48.8267Z" fill="currentColor"/></symbol>
   <symbol id="fleche" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -35,24 +35,35 @@
   <symbol id="etoile" viewBox="0 0 16 16"><path d="M8 1.6l1.9 4.1 4.5.5-3.4 3 1 4.4L8 11.3l-4 2.3 1-4.4-3.4-3 4.5-.5z" fill="currentColor"/></symbol>
 </svg>
 
-<header class="nav" id="nav">
-  <a class="nav__logo" href="/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+<header class="nav seul-en" id="nav">
+  <a class="nav__logo" href="/" aria-label="RNDS, home"><svg aria-hidden="true"><use href="#mot"/></svg></a>
   <nav class="nav__liens" aria-label="Sections">
-    <a href="/#appli">L’app</a>
+    <a href="/#appli">The app</a>
     <a href="/#camp">Camp</a>
-    <a href="/#avis">Avis</a>
+    <a href="/#avis">Reviews</a>
+    <a href="/en/support.html">Support</a>
+  </nav>
+  <a class="nav__langue" href="/fr/" hreflang="fr" lang="fr" title="Version française">FR</a>
+  <a class="pilule pilule--noire nav__cta" href="https://apps.apple.com/app/rnds/id6819875092">Download</a>
+</header>
+<header class="nav seul-fr">
+  <a class="nav__logo" href="/fr/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+  <nav class="nav__liens" aria-label="Sections">
+    <a href="/fr/#appli">L’app</a>
+    <a href="/fr/#camp">Camp</a>
+    <a href="/fr/#avis">Avis</a>
     <a href="/support.html">Support</a>
   </nav>
-  <a class="nav__langue" href="/en/" hreflang="en" lang="en" title="English version">EN</a>
+  <a class="nav__langue" href="/?lang=en" hreflang="en" lang="en" title="English version">EN</a>
   <a class="pilule pilule--noire nav__cta" href="https://apps.apple.com/app/rnds/id6819875092">Télécharger</a>
 </header>
 
 <main class="erreur" id="contenu">
   <div class="erreur__contenu">
     <p class="erreur__chiffre" aria-hidden="true">0:00</p>
-    <h1 class="titre titre--l">Fin du round. <span>Cette page n’existe pas, ou plus.</span></h1>
-    <a class="pilule pilule--noire" href="/">Retour à l’accueil</a>
-    <p class="erreur__aide" lang="en">Page not found. <a href="/en/">English version</a></p>
+    <h1 class="titre titre--l">End of round. <span>This page doesn’t exist, or not anymore.</span></h1>
+    <a class="pilule pilule--noire" href="/">Back to home</a>
+    <p class="erreur__aide" lang="fr">Page introuvable. <a href="/fr/">Version française</a></p>
   </div>
 </main>
 
@@ -70,32 +81,62 @@
   </div>
 </template>
 
-<footer class="pied">
+<footer class="pied seul-en">
   <div class="enveloppe">
     <div class="pied__haut">
       <div class="pied__marque">
-        <a class="nav__logo" href="/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+        <a class="nav__logo" href="/" aria-label="RNDS, home"><svg aria-hidden="true"><use href="#mot"/></svg></a>
+        <p>A combat sports app made in Lyon, France.</p>
+      </div>
+      <div class="pied__cols">
+        <div>
+          <p class="pied__titre">The app</p>
+          <ul><li><a href="/#appli">Timer</a></li><li><a href="/#salle">Sparring</a></li><li><a href="/#camp">Camp</a></li><li><a href="/#avis">Reviews</a></li><li><a href="/en/boxing-timer/">Online timer</a></li></ul>
+        </div>
+        <div>
+          <p class="pied__titre">Info</p>
+          <ul><li><a href="/en/support.html">Support</a></li><li><a href="/en/privacy.html">Privacy</a></li><li><a href="/en/terms.html">Terms</a></li><li><a href="/en/legal.html">Legal notice</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Version française</a></li></ul>
+        </div>
+        <div>
+          <p class="pied__titre">Contact</p>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/#partenaires">Partners</a></li><li>Lyon, France</li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="pied__marques pied__marques--seul">Apple, the Apple logo, Apple Watch, iPhone and Health are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+    <div class="pied__bas">
+      <span>© 2026 RNDS. This site uses no cookies.</span>
+      <span>In Lyon, it’s <span class="heure" id="heure">--<i>:</i>--</span>.</span>
+    </div>
+  </div>
+  <p class="pied__geant" aria-hidden="true">Round after round.</p>
+</footer>
+<footer class="pied seul-fr">
+  <div class="enveloppe">
+    <div class="pied__haut">
+      <div class="pied__marque">
+        <a class="nav__logo" href="/fr/" aria-label="RNDS, accueil"><svg aria-hidden="true"><use href="#mot"/></svg></a>
         <p>Une app de sports de combat faite à Lyon.</p>
       </div>
       <div class="pied__cols">
         <div>
           <p class="pied__titre">L’app</p>
-          <ul><li><a href="/#appli">Timer</a></li><li><a href="/#salle">Sparring</a></li><li><a href="/#camp">Camp</a></li><li><a href="/#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li></ul>
+          <ul><li><a href="/fr/#appli">Timer</a></li><li><a href="/fr/#salle">Sparring</a></li><li><a href="/fr/#camp">Camp</a></li><li><a href="/fr/#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li></ul>
         </div>
         <div>
           <p class="pied__titre">Infos</p>
-          <ul><li><a href="/support.html">Support</a></li><li><a href="/confidentialite.html">Confidentialité</a></li><li><a href="/conditions.html">Conditions</a></li><li><a href="/mentions-legales.html">Mentions légales</a></li><li><a href="/en/" hreflang="en" lang="en">English version</a></li></ul>
+          <ul><li><a href="/support.html">Support</a></li><li><a href="/confidentialite.html">Confidentialité</a></li><li><a href="/conditions.html">Conditions</a></li><li><a href="/mentions-legales.html">Mentions légales</a></li><li><a href="/?lang=en" hreflang="en" lang="en">English version</a></li></ul>
         </div>
         <div>
           <p class="pied__titre">Contact</p>
-          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/fr/#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
         </div>
       </div>
     </div>
     <p class="pied__marques pied__marques--seul">Apple, le logo Apple, Apple Watch, iPhone et Santé sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc.</p>
     <div class="pied__bas">
       <span>© 2026 RNDS. Ce site n’utilise aucun cookie.</span>
-      <span>À Lyon, il est <span class="heure" id="heure">--<i>:</i>--</span>.</span>
+      <span>À Lyon, il est <span class="heure">--<i>:</i>--</span>.</span>
     </div>
   </div>
   <p class="pied__geant" aria-hidden="true">Round après round.</p>

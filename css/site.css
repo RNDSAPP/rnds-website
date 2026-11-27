@@ -647,3 +647,6 @@ ul, ol { list-style: none; }
   .tm-formats { font-size: 14px; }
 }
 .pied__marques--seul { padding-left: 0; margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(11,11,11,.12); }
+
+/* 404 et invitations : en-tête et pied anglais par défaut, français quand l'invitation passe en français */
+html[lang="fr"] .seul-en, html:not([lang="fr"]) .seul-fr { display: none !important; }

@@ -150,12 +150,12 @@
   }));
 
   /* Heure de Lyon dans le pied de page */
-  const heure = $('#heure');
-  if (heure) {
+  const heures = $$('.heure');
+  if (heures.length) {
     const fmt = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' });
     const maj = () => {
       const [h, m] = fmt.format(new Date()).split(':');
-      heure.innerHTML = `${h}<i>:</i>${m}`;
+      heures.forEach(heure => { heure.innerHTML = `${h}<i>:</i>${m}`; });
     };
     maj();
     setInterval(maj, 20000);
