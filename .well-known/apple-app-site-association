@@ -2,10 +2,22 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["343SJ34HAP.com.rnds.marcbouraoui"],
+        "appIDs": [
+          "343SJ34HAP.com.rnds.marcbouraoui"
+        ],
         "components": [
-          { "/": "/u/*", "comment": "Invitation : rnds.app/u/pseudo" },
-          { "/": "/s/*", "comment": "Séance partagée : rnds.app/s/id" }
+          {
+            "/": "/u/*",
+            "comment": "Invitation : rnds.app/u/pseudo"
+          },
+          {
+            "/": "/s/*",
+            "comment": "Séance partagée : rnds.app/s/id"
+          },
+          {
+            "/": "/c/*",
+            "comment": "Séance envoyée par un coach : rnds.app/c/workout"
+          }
         ]
       }
     ]

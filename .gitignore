@@ -1,2 +1,7 @@
 .DS_Store
 _*.html
+
+# Notes de design en local (pas sur le site public)
+PRODUCT.md
+DESIGN.md
+.impeccable/

@@ -3,8 +3,13 @@
 (() => {
   const m = location.pathname.match(/^\/u\/([a-z0-9._]{3,20})\/?$/i);
   const seance = /^\/s\/[0-9a-f-]{36}\/?$/i.test(location.pathname);
-  if (!m && !seance) { document.title = 'Page introuvable · RNDS'; return; }
-  const pseudo = m ? '@' + m[1].toLowerCase() : '';
+  /* Séance envoyée par un coach : rnds.app/c/workout?d=… Le jeton est le JSON de la séance en
+     base64url, le même que l'app lit. Tout se décode ici, rien n'est demandé à un serveur. */
+  const coach = location.pathname.match(/^\/c\/([a-z]+)\/?$/i);
+  const jeton = coach ? new URLSearchParams(location.search).get('d') : null;
+  const sceance = jeton && jeton.length <= 22000 ? lire(jeton) : null;
+  if (!m && !seance && !sceance) { document.title = 'Page introuvable · RNDS'; return; }
+  const pseudo = m ? '@' + m[1].toLowerCase() : (sceance ? String(sceance.coach || '').slice(0, 40) : '');
   const en = /^en\b/i.test(navigator.language || '');
   const s = seance ? (en ? {
     label: 'Shared session', titre: 'A session on RNDS.', lede: 'Install RNDS to see it and follow your friend’s training.',
@@ -24,7 +29,16 @@
     aide: `Une fois l’app installée, cherche ${pseudo} dans Social › Amis pour le suivre.`,
     badge: '/img/badges/app-store-fr-fr.svg', badgeAlt: 'Télécharger dans l’App Store', badgeW: 152, accueil: '/', page: 'Invitation · RNDS'
   };
-  const t = Object.assign(t0, s);
+  const c0 = sceance ? (en ? {
+    label: 'Coach session', titre: 'sent you a session.', lede: resume(sceance),
+    aide: 'Once the app is installed, open this link again: the session loads straight into RNDS.',
+    page: 'Coach session · RNDS'
+  } : {
+    label: 'Séance de ton coach', titre: 't’envoie une séance.', lede: resume(sceance),
+    aide: 'Une fois l’app installée, rouvre ce lien : la séance se charge toute seule dans RNDS.',
+    page: 'Séance de coach · RNDS'
+  }) : {};
+  const t = Object.assign(t0, s, c0);
   const vue = document.getElementById('invitation').content.cloneNode(true);
   vue.querySelectorAll('[data-t]').forEach(n => { n.textContent = t[n.dataset.t]; });
   /* Titre en chasse fixe : point et apostrophe resserrés, comme dans le reste du site */
@@ -45,3 +59,29 @@
   document.documentElement.lang = en ? 'en' : 'fr';
   document.title = seance ? `${t.label} · RNDS` : `${pseudo} · ${t.page}`;
 })();
+
+/* Décode le jeton du lien : base64url -> JSON. Renvoie null si quoi que ce soit cloche. */
+function lire(jeton) {
+  try {
+    let b = jeton.replace(/-/g, '+').replace(/_/g, '/');
+    b += '='.repeat((4 - b.length % 4) % 4);
+    const octets = Uint8Array.from(atob(b), ch => ch.charCodeAt(0));
+    const o = JSON.parse(new TextDecoder().decode(octets));
+    return o && typeof o === 'object' && typeof o.title === 'string' ? o : null;
+  } catch { return null; }
+}
+
+/* « Sac du soir » — 6 × 3:00, 1:00 de repos. Tout est posé en texte, jamais en HTML :
+   un nom de séance ou de coach ne peut donc pas glisser de script dans la page. */
+function resume(s) {
+  const horloge = n => {
+    const v = Math.max(0, Math.min(5999, parseInt(n, 10) || 0));
+    return Math.floor(v / 60) + ':' + String(v % 60).padStart(2, '0');
+  };
+  const titre = String(s.title || '').slice(0, 60);
+  const rounds = Math.max(1, Math.min(30, parseInt(s.rounds, 10) || 0));
+  const détail = (s.kind && s.kind !== 'combat')
+    ? ''
+    : ` — ${rounds} × ${horloge(s.roundSeconds)}, ${horloge(s.restSeconds)} de repos`;
+  return titre ? `« ${titre} »${détail}.` : 'Une séance t’attend.';
+}
