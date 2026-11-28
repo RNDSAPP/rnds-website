@@ -5,3 +5,15 @@ _*.html
 PRODUCT.md
 DESIGN.md
 .impeccable/
+
+# Secrets et fichiers de travail : GitHub Pages sert tel quel tout fichier commité, fichiers cachés compris
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+AuthKey_*
+.claude/
+*.log
+node_modules/

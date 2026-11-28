@@ -67,11 +67,14 @@
   </div>
 </main>
 
-<!-- Invitations : l'app partage des liens rnds.app/u/pseudo, /s/… et /c/…, que GitHub Pages sert avec cette page -->
+<!-- Invitations : l'app partage des liens rnds.app/u/pseudo, /s/… et /c/…, que GitHub Pages sert avec cette page.
+     js/invitation.js remplit ce modèle, toujours en texte simple. Le texte libre d'un lien /c/ (titre de la séance,
+     nom du coach) ne va que dans la ligne data-t="expediteur", présenté comme écrit par l'expéditeur. -->
 <template id="invitation">
   <div class="erreur__contenu invitation">
     <h1 class="titre titre--l"><span class="pseudo"></span> <span data-t="titre"></span></h1>
     <p class="chapeau"><span data-t="lede"></span> <b data-t="appareils"></b></p>
+    <p class="erreur__aide" data-t="expediteur" style="overflow-wrap:anywhere"></p>
     <div class="actions">
       <a class="badge-store" href="https://apps.apple.com/app/rnds/id6819875092" data-app-store><img alt=""></a>
       <a class="pilule pilule--blanche" data-t="decouvrir"></a>
