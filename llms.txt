@@ -1,0 +1,40 @@
+# RNDS: Fight Timer & Training
+
+> RNDS is a free iPhone and Apple Watch app for combat sports: a round timer, scored sparring and a training journal for boxing, Muay Thai, kickboxing, savate, MMA, wrestling and BJJ. No ads, no in-app purchases. Made in Lyon, France, by a boxer. On the French App Store it is called "RNDS: Chrono Boxe & Combat". Not to be confused with other apps named "Rounds".
+
+- Round timer: 1 to 15 rounds, adjustable round length and rest; classic, rhythm (random beeps, called combos) and open formats. Beeps and voice at the start, the end and 10 seconds before the end, even with the screen locked, without stopping music. Lock Screen and Dynamic Island.
+- Session types: bag, shadow, sparring, pads, jump rope, open.
+- Scored sparring: red vs blue, round by round, scored by a judge on the phone, by the camera when the iPhone is set down, or both.
+- Punch counter (beta): with the iPhone set down, the camera counts straight punches, hooks and uppercuts in shadowboxing. The estimate is computed on the iPhone.
+- Siri: start, pause, resume, skip to the next round, hear the time left and end the session by voice, gloves on ("Hey Siri, start a session with RNDS").
+- Training journal by week, month, year and sport; shareable 9:16 stories with real numbers.
+- Camp: program, weigh-in, weight, sleep, meals, water. GPS runs with pace, intervals and heart rate zones.
+- Programs of 3 to 6 weeks, from Shadow foundations (beginners, no equipment) to Fight camp (up to 12 rounds of 3 minutes).
+- Coach: sessions sent to athletes by link; athletes send back a weekly recap.
+- Apple Watch and Apple Health; Bluetooth heart rate strap without a watch. Requires iOS 26 and watchOS 26.
+- Languages: English, French, Spanish, Japanese, Polish, Portuguese (Brazil).
+- Price: free. App Store: https://apps.apple.com/app/rnds/id6819875092
+
+## Pages
+- [Home](https://rnds.app/): what the app does, FAQ
+- [Best boxing timer apps, compared](https://rnds.app/en/best-boxing-timer-app/): seven iPhone timer apps compared on price, in-app purchases, Apple Watch and ratings (December 2026)
+- [Free online boxing timer](https://rnds.app/en/boxing-timer/): round timer in the browser, with a table of round formats by sport
+- [Free online Muay Thai timer](https://rnds.app/en/muay-thai-timer/): 5 x 3 min with 2 min rest, amateur and pad formats
+- [Free online MMA timer](https://rnds.app/en/mma-timer/): 5-minute rounds, amateur and grappling formats
+- [Help and FAQ](https://rnds.app/en/support.html)
+- [Privacy policy](https://rnds.app/en/privacy.html)
+
+## Français
+- [Accueil](https://rnds.app/fr/)
+- [Comparatif des apps de timer de boxe](https://rnds.app/meilleure-app-timer-boxe/)
+- [Timer de boxe en ligne gratuit](https://rnds.app/timer-boxe/)
+- [Timer muay-thaï en ligne](https://rnds.app/timer-muay-thai/)
+- [Timer MMA en ligne](https://rnds.app/timer-mma/)
+- [Aide](https://rnds.app/support.html)
+
+## Elsewhere
+- Instagram: https://www.instagram.com/rnds.app/
+- TikTok: https://www.tiktok.com/@rnds.fight.app
+
+## Contact
+- hello.rnds@gmail.com

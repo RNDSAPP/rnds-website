@@ -110,7 +110,7 @@
   if (car) {
     const items = $$('.carrousel__piste > li', car);
     const legende = $('.carrousel__legende', car);
-    let i = 0;
+    let i = 0, proche = false;
     const placer = () => {
       items.forEach((li, k) => {
         const o = k - i;
@@ -118,7 +118,7 @@
         li.classList.toggle('est-centre', o === 0);
         li.classList.toggle('est-loin', Math.abs(o) > 2);
         li.setAttribute('aria-hidden', o !== 0);
-        $$('img', li).forEach(img => { img.loading = Math.abs(o) <= 2 ? 'eager' : 'lazy'; });
+        $$('img', li).forEach(img => { img.loading = proche && Math.abs(o) <= 2 ? 'eager' : 'lazy'; });
       });
       legende.innerHTML = items[i].dataset.legende + ` <span class="sr-only">(${i + 1} / ${items.length})</span>`;
     };
@@ -138,6 +138,11 @@
     });
     car.classList.add('est-pret');
     aller(1);
+    /* Les captures voisines se chargent à l'approche du carrousel, pas avec la page */
+    if ('IntersectionObserver' in window) {
+      const vue = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { proche = true; placer(); vue.disconnect(); } }, { rootMargin: '600px 0px' });
+      vue.observe(car);
+    } else { proche = true; placer(); }
   }
 
   /* Copier l'adresse */

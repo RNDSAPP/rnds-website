@@ -1,6 +1,6 @@
 document.documentElement.classList.add('js');
 
-/* rnds.app s'ouvre en anglais. Un téléphone réglé en français arrive sur /fr/,
+/* rnds.app s'ouvre en anglais. Un navigateur réglé en français (téléphone ou ordinateur) arrive sur /fr/,
    sauf si on vient d'une autre page du site ou si l'anglais est demandé (?lang=en). */
 (() => {
   const p = location.pathname;

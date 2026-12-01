@@ -18,6 +18,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://rnds.app/img/og.jpg">
+  <meta name="apple-itunes-app" content="app-id=6819875092">
   <meta name="theme-color" content="#f2eae3">
   <link rel="canonical" href="https://rnds.app/timer-boxe/">
   <link rel="alternate" hreflang="fr" href="https://rnds.app/timer-boxe/">
@@ -29,16 +30,86 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/kode-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
-    <script type="application/ld+json">
+  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://rnds.app/#organization",
+        "name": "RNDS",
+        "url": "https://rnds.app/",
+        "logo": "https://rnds.app/img/icone-512.png",
+        "description": "Éditeur de RNDS, l’app iPhone et Apple Watch des sports de combat, faite à Lyon.",
+        "email": "hello.rnds@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lyon",
+          "addressCountry": "FR"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Marc Bouraoui"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/rnds/id6819875092",
+          "https://www.instagram.com/rnds.app/",
+          "https://www.tiktok.com/@rnds.fight.app"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://rnds.app/#website",
+        "url": "https://rnds.app/",
+        "name": "RNDS",
+        "inLanguage": [
+          "en",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://rnds.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rnds.app/timer-boxe/#webpage",
+        "url": "https://rnds.app/timer-boxe/",
+        "name": "Timer de boxe en ligne",
+        "inLanguage": "fr",
+        "isPartOf": {
+          "@id": "https://rnds.app/#website"
+        },
+        "about": {
+          "@id": "https://rnds.app/timer-boxe/#timer"
+        },
+        "breadcrumb": {
+          "@id": "https://rnds.app/timer-boxe/#fil"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rnds.app/timer-boxe/#fil",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://rnds.app/fr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Timer de boxe en ligne",
+            "item": "https://rnds.app/timer-boxe/"
+          }
+        ]
+      },
+      {
         "@type": "WebApplication",
-        "@id": "https://rnds.app/timer-boxe/#app",
+        "@id": "https://rnds.app/timer-boxe/#timer",
         "name": "Timer de boxe RNDS",
         "url": "https://rnds.app/timer-boxe/",
-        "description": "Timer de rounds gratuit dans le navigateur pour la boxe, le muay-thaï, le kick-boxing, le MMA et la lutte : rounds et repos réglables, cloche et signal 10 secondes avant la fin.",
+        "description": "Timer de rounds gratuit dans le navigateur pour la boxe, le muay-thaï, le kick-boxing, le MMA et la lutte : rounds et repos réglables, cloche et signal 10 s avant la fin.",
         "applicationCategory": "SportsApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
@@ -54,13 +125,49 @@
         }
       },
       {
-        "@type": "Organization",
-        "@id": "https://rnds.app/#organization",
-        "name": "RNDS",
-        "url": "https://rnds.app/",
-        "logo": "https://rnds.app/img/icone-512.png",
-        "sameAs": [
-          "https://apps.apple.com/app/rnds/id6819875092"
+        "@type": "FAQPage",
+        "@id": "https://rnds.app/timer-boxe/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Le timer est-il gratuit ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Le timer de boxe en ligne de RNDS est gratuit, sans compte et sans publicité. Il tourne entièrement dans ton navigateur : rien n’est envoyé."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi je n’entends pas la cloche sur iPhone ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sur iPhone, le mode silencieux coupe le son des pages web. Désactive-le, monte le volume et appuie sur Démarrer : c’est ce geste qui autorise le son. Si l’écran se verrouille, le navigateur s’arrête de sonner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Peut-on l’afficher sur la télé de la salle ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Ouvre la page sur un ordinateur relié à la télé et appuie sur Plein écran (ou la touche F) : les chiffres prennent tout l’écran et se lisent depuis le ring. Depuis un iPhone, utilise la recopie de l’écran."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le timer marche-t-il sans connexion ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Une fois la page chargée, oui : tout se passe sur ton appareil. Garde l’onglet ouvert."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle différence avec l’app RNDS ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L’app sonne même écran verrouillé, sans couper ta musique, et garde chaque round dans ton journal. Elle ajoute un mode rythmé, des programmes et l’Apple Watch. Elle est gratuite sur l’App Store."
+            }
+          }
         ]
       }
     ]
@@ -92,8 +199,8 @@
 <main id="contenu">
   <section class="tm-tete">
     <div class="enveloppe">
-      <h1 class="titre titre--l">Timer de boxe <span>Gratuit, dans ton navigateur.</span></h1>
-      <p class="chapeau">Choisis un format, appuie sur Démarrer. <b>La cloche sonne à chaque round, avec un signal 10&nbsp;secondes avant la fin.</b> Rien à installer, aucun compte.</p>
+      <h1 class="titre titre--l">Timer de boxe. <span>Gratuit, dans ton navigateur.</span></h1>
+      <p class="chapeau">Choisis un format, appuie sur Démarrer. <b>La cloche sonne à chaque round, avec un signal 10&nbsp;secondes avant la fin.</b> Un minuteur de rounds, rien à installer, aucun compte.</p>
     </div>
   </section>
 
@@ -145,6 +252,7 @@
       <section class="tm-bloc"><h2>Combien de rounds et combien de temps&#8239;?</h2><div><p>Ça dépend du sport et du niveau. <b>En boxe amateur, un combat se dispute en 3 rounds de 3 minutes, avec 1 minute de repos.</b> En boxe pro, un championnat masculin va jusqu’à 12 rounds de 3 minutes. En MMA, c’est 3 rounds de 5 minutes, et 5 rounds pour les combats pour un titre.</p><table class="tm-formats"><thead><tr><th scope="col">Sport</th><th scope="col">Rounds</th><th scope="col">Repos</th></tr></thead><tbody><tr><td>Boxe amateur (élite)</td><td class="n">3 × 3 min</td><td>1 min</td></tr><tr><td>Boxe pro, hommes</td><td class="n">jusqu’à 12 × 3 min</td><td>1 min</td></tr><tr><td>Boxe pro, femmes</td><td class="n">jusqu’à 10 × 2 min</td><td>1 min</td></tr><tr><td>Muay-thaï pro</td><td class="n">5 × 3 min</td><td>2 min</td></tr><tr><td>Kick-boxing, K-1</td><td class="n">3 × 3 min</td><td>1 min</td></tr><tr><td>MMA</td><td class="n">3 × 5 min</td><td>1 min</td></tr><tr><td>MMA, combat pour un titre</td><td class="n">5 × 5 min</td><td>1 min</td></tr><tr><td>Lutte (seniors)</td><td class="n">2 × 3 min</td><td>30 s</td></tr></tbody></table><p>Les jeunes et les débutants boxent souvent des rounds plus courts, de 1&nbsp;min&nbsp;30 à 2&nbsp;min. Le format exact dépend de l’âge, de la catégorie et de la fédération&nbsp;: vérifie le règlement de ta compétition.</p></div></section>
       <section class="tm-bloc"><h2>Quel format pour s’entraîner&#8239;?</h2><div><p><b>Au sac, 6 rounds de 3 minutes avec 1 minute de repos font une bonne séance de 23 minutes.</b> Pour préparer un combat, cale tes rounds sur ceux du jour J, puis ajoute-en un ou deux. En muay-thaï, garde les 2 minutes de repos du format pro&nbsp;: c’est le temps de récupération que tu auras en combat.</p><p>En JJB, il n’y a pas de rounds en compétition&nbsp;: un combat dure de 5 à 10&nbsp;minutes selon la ceinture. À l’entraînement, on enchaîne des «&nbsp;rolls&nbsp;» de 5 ou 6&nbsp;minutes avec une minute pour changer de partenaire.</p></div></section>
       <section class="tm-bloc"><h2>Questions fréquentes</h2><div><div class="faq"><details><summary>Le timer est-il gratuit&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui. Le timer de boxe en ligne de RNDS est gratuit, sans compte et sans publicité. Il tourne entièrement dans ton navigateur&nbsp;: rien n’est envoyé.</p></details><details><summary>Pourquoi je n’entends pas la cloche sur iPhone&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Sur iPhone, le mode silencieux coupe le son des pages web. Désactive-le, monte le volume et appuie sur Démarrer&nbsp;: c’est ce geste qui autorise le son. Si l’écran se verrouille, le navigateur s’arrête de sonner.</p></details><details><summary>Peut-on l’afficher sur la télé de la salle&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui. Ouvre la page sur un ordinateur relié à la télé et appuie sur Plein écran (ou la touche F)&nbsp;: les chiffres prennent tout l’écran et se lisent depuis le ring. Depuis un iPhone, utilise la recopie de l’écran.</p></details><details><summary>Le timer marche-t-il sans connexion&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Une fois la page chargée, oui&nbsp;: tout se passe sur ton appareil. Garde l’onglet ouvert.</p></details><details><summary>Quelle différence avec l’app RNDS&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>L’app sonne même écran verrouillé, sans couper ta musique, et garde chaque round dans ton journal. Elle ajoute un mode rythmé, des programmes et l’Apple Watch. Elle est gratuite sur l’App Store.</p></details></div></div></section>
+      <section class="tm-bloc"><h2>Les timers par sport</h2><div><p>Chaque timer s’ouvre sur les formats de son sport. Tous sont gratuits, sans compte.</p><ul class="tm-autres"><li><a href="/timer-boxe/" aria-current="page">Timer de boxe</a></li><li><a href="/timer-muay-thai/">Timer muay-thaï</a></li><li><a href="/timer-mma/">Timer MMA</a></li></ul></div></section>
     </div>
   </div>
 </main>
@@ -159,7 +267,7 @@
       <div class="pied__cols">
         <div>
           <p class="pied__titre">L’app</p>
-          <ul><li><a href="/fr/#appli">Timer</a></li><li><a href="/fr/#salle">Sparring</a></li><li><a href="/fr/#camp">Camp</a></li><li><a href="/fr/#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li></ul>
+          <ul><li><a href="/fr/#appli">Timer</a></li><li><a href="/fr/#salle">Sparring</a></li><li><a href="/fr/#camp">Camp</a></li><li><a href="/fr/#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li><li><a href="/meilleure-app-timer-boxe/">Comparatif des apps</a></li></ul>
         </div>
         <div>
           <p class="pied__titre">Infos</p>
@@ -167,7 +275,7 @@
         </div>
         <div>
           <p class="pied__titre">Contact</p>
-          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/fr/#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="https://www.instagram.com/rnds.app/" rel="me">Instagram</a></li><li><a href="https://www.tiktok.com/@rnds.fight.app" rel="me">TikTok</a></li><li><a href="/fr/#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
         </div>
       </div>
     </div>

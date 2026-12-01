@@ -17,3 +17,6 @@ AuthKey_*
 .claude/
 *.log
 node_modules/
+
+# Fiches de travail des images (origine, outil) : gardées en local, pas sur le site
+img/**/*.json

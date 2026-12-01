@@ -18,6 +18,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://rnds.app/img/og-en.jpg">
+  <meta name="apple-itunes-app" content="app-id=6819875092">
   <meta name="theme-color" content="#f2eae3">
   <link rel="canonical" href="https://rnds.app/en/boxing-timer/">
   <link rel="alternate" hreflang="fr" href="https://rnds.app/timer-boxe/">
@@ -29,13 +30,83 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/kode-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
-    <script type="application/ld+json">
+  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://rnds.app/#organization",
+        "name": "RNDS",
+        "url": "https://rnds.app/",
+        "logo": "https://rnds.app/img/icone-512.png",
+        "description": "Publisher of RNDS, the iPhone and Apple Watch app for combat sports, made in Lyon, France.",
+        "email": "hello.rnds@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lyon",
+          "addressCountry": "FR"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Marc Bouraoui"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/rnds/id6819875092",
+          "https://www.instagram.com/rnds.app/",
+          "https://www.tiktok.com/@rnds.fight.app"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://rnds.app/#website",
+        "url": "https://rnds.app/",
+        "name": "RNDS",
+        "inLanguage": [
+          "en",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://rnds.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rnds.app/en/boxing-timer/#webpage",
+        "url": "https://rnds.app/en/boxing-timer/",
+        "name": "Online boxing timer",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://rnds.app/#website"
+        },
+        "about": {
+          "@id": "https://rnds.app/en/boxing-timer/#timer"
+        },
+        "breadcrumb": {
+          "@id": "https://rnds.app/en/boxing-timer/#fil"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rnds.app/en/boxing-timer/#fil",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rnds.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Online boxing timer",
+            "item": "https://rnds.app/en/boxing-timer/"
+          }
+        ]
+      },
+      {
         "@type": "WebApplication",
-        "@id": "https://rnds.app/en/boxing-timer/#app",
+        "@id": "https://rnds.app/en/boxing-timer/#timer",
         "name": "RNDS boxing timer",
         "url": "https://rnds.app/en/boxing-timer/",
         "description": "Free in-browser round timer for boxing, Muay Thai, kickboxing, MMA and wrestling: adjustable rounds and rest, bell and 10-second warning.",
@@ -54,13 +125,49 @@
         }
       },
       {
-        "@type": "Organization",
-        "@id": "https://rnds.app/#organization",
-        "name": "RNDS",
-        "url": "https://rnds.app/",
-        "logo": "https://rnds.app/img/icone-512.png",
-        "sameAs": [
-          "https://apps.apple.com/app/rnds/id6819875092"
+        "@type": "FAQPage",
+        "@id": "https://rnds.app/en/boxing-timer/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the timer free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The RNDS online boxing timer is free, with no account and no ads. It runs entirely in your browser, and nothing is sent anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can’t I hear the bell on iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On iPhone, silent mode mutes web pages. Turn it off, raise the volume and press Start: that tap is what allows sound. If the screen locks, the browser stops ringing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I show it on the gym TV?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open the page on a computer connected to the TV and press Full screen (or the F key): the numbers fill the screen and can be read from the ring. From an iPhone, use screen mirroring."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Once the page has loaded, yes: everything runs on your device. Keep the tab open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is it different from the RNDS app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The app rings even with the screen locked, without stopping your music, and keeps every round in your journal. It adds a rhythm mode, programs and Apple Watch support. It is free on the App Store."
+            }
+          }
         ]
       }
     ]
@@ -92,8 +199,8 @@
 <main id="contenu">
   <section class="tm-tete">
     <div class="enveloppe">
-      <h1 class="titre titre--l">Boxing timer <span>Free, in your browser.</span></h1>
-      <p class="chapeau">Pick a format and press Start. <b>The bell rings every round, with a warning 10&nbsp;seconds before the end.</b> Nothing to install, no account.</p>
+      <h1 class="titre titre--l">Boxing timer. <span>Free, in your browser.</span></h1>
+      <p class="chapeau">Pick a format and press Start. <b>The bell rings every round, with a warning 10&nbsp;seconds before the end.</b> A round interval timer with nothing to install and no account.</p>
     </div>
   </section>
 
@@ -145,6 +252,7 @@
       <section class="tm-bloc"><h2>How many rounds, and how long?</h2><div><p>It depends on the sport and the level. <b>An amateur boxing bout is 3 rounds of 3 minutes, with 1 minute of rest.</b> A men’s pro title fight goes up to 12 rounds of 3 minutes. MMA is 3 rounds of 5 minutes, and 5 rounds for title fights.</p><table class="tm-formats"><thead><tr><th scope="col">Sport</th><th scope="col">Rounds</th><th scope="col">Rest</th></tr></thead><tbody><tr><td>Amateur boxing (elite)</td><td class="n">3 × 3 min</td><td>1 min</td></tr><tr><td>Pro boxing, men</td><td class="n">up to 12 × 3 min</td><td>1 min</td></tr><tr><td>Pro boxing, women</td><td class="n">up to 10 × 2 min</td><td>1 min</td></tr><tr><td>Pro Muay Thai</td><td class="n">5 × 3 min</td><td>2 min</td></tr><tr><td>Kickboxing, K-1</td><td class="n">3 × 3 min</td><td>1 min</td></tr><tr><td>MMA</td><td class="n">3 × 5 min</td><td>1 min</td></tr><tr><td>MMA title fight</td><td class="n">5 × 5 min</td><td>1 min</td></tr><tr><td>Wrestling (seniors)</td><td class="n">2 × 3 min</td><td>30 s</td></tr></tbody></table><p>Juniors and beginners often box shorter rounds, from 90&nbsp;seconds to 2&nbsp;minutes. The exact format depends on age, category and governing body, so check the rules of your event.</p></div></section>
       <section class="tm-bloc"><h2>Which format for training?</h2><div><p><b>On the bag, 6 rounds of 3 minutes with 1 minute of rest make a solid 23-minute session.</b> For a fight camp, match the rounds of fight night, then add one or two. In Muay Thai, keep the 2-minute rest of the pro format: that is the recovery you will get in the fight.</p><p>BJJ has no rounds in competition: a match lasts 5 to 10&nbsp;minutes depending on the belt. In training, people chain 5 or 6-minute rolls with a minute to switch partners.</p></div></section>
       <section class="tm-bloc"><h2>Frequently asked questions</h2><div><div class="faq"><details><summary>Is the timer free?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes. The RNDS online boxing timer is free, with no account and no ads. It runs entirely in your browser, and nothing is sent anywhere.</p></details><details><summary>Why can’t I hear the bell on iPhone?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>On iPhone, silent mode mutes web pages. Turn it off, raise the volume and press Start: that tap is what allows sound. If the screen locks, the browser stops ringing.</p></details><details><summary>Can I show it on the gym TV?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes. Open the page on a computer connected to the TV and press Full screen (or the F key): the numbers fill the screen and can be read from the ring. From an iPhone, use screen mirroring.</p></details><details><summary>Does it work offline?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Once the page has loaded, yes: everything runs on your device. Keep the tab open.</p></details><details><summary>How is it different from the RNDS app?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>The app rings even with the screen locked, without stopping your music, and keeps every round in your journal. It adds a rhythm mode, programs and Apple Watch support. It is free on the App Store.</p></details></div></div></section>
+      <section class="tm-bloc"><h2>Timers by sport</h2><div><p>Each timer opens on the formats of its sport. All are free, with no account.</p><ul class="tm-autres"><li><a href="/en/boxing-timer/" aria-current="page">Boxing timer</a></li><li><a href="/en/muay-thai-timer/">Muay Thai timer</a></li><li><a href="/en/mma-timer/">MMA timer</a></li></ul></div></section>
     </div>
   </div>
 </main>
@@ -159,7 +267,7 @@
       <div class="pied__cols">
         <div>
           <p class="pied__titre">The app</p>
-          <ul><li><a href="/#appli">Timer</a></li><li><a href="/#salle">Sparring</a></li><li><a href="/#camp">Camp</a></li><li><a href="/#avis">Reviews</a></li><li><a href="/en/boxing-timer/">Online timer</a></li></ul>
+          <ul><li><a href="/#appli">Timer</a></li><li><a href="/#salle">Sparring</a></li><li><a href="/#camp">Camp</a></li><li><a href="/#avis">Reviews</a></li><li><a href="/en/boxing-timer/">Online timer</a></li><li><a href="/en/best-boxing-timer-app/">Compare apps</a></li></ul>
         </div>
         <div>
           <p class="pied__titre">Info</p>
@@ -167,7 +275,7 @@
         </div>
         <div>
           <p class="pied__titre">Contact</p>
-          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="/#partenaires">Partners</a></li><li>Lyon, France</li></ul>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="https://www.instagram.com/rnds.app/" rel="me">Instagram</a></li><li><a href="https://www.tiktok.com/@rnds.fight.app" rel="me">TikTok</a></li><li><a href="/#partenaires">Partners</a></li><li>Lyon, France</li></ul>
         </div>
       </div>
     </div>

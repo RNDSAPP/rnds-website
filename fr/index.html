@@ -28,10 +28,10 @@
   <link rel="icon" href="/img/favicon.png" type="image/png" sizes="64x64">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <script src="/js/debut.js"></script>
   <link rel="preload" href="/fonts/kode-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/debut.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,8 +42,21 @@
         "name": "RNDS",
         "url": "https://rnds.app/",
         "logo": "https://rnds.app/img/icone-512.png",
+        "description": "Éditeur de RNDS, l’app iPhone et Apple Watch des sports de combat, faite à Lyon.",
+        "email": "hello.rnds@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lyon",
+          "addressCountry": "FR"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Marc Bouraoui"
+        },
         "sameAs": [
-          "https://apps.apple.com/app/rnds/id6819875092"
+          "https://apps.apple.com/app/rnds/id6819875092",
+          "https://www.instagram.com/rnds.app/",
+          "https://www.tiktok.com/@rnds.fight.app"
         ]
       },
       {
@@ -52,8 +65,8 @@
         "url": "https://rnds.app/",
         "name": "RNDS",
         "inLanguage": [
-          "fr",
-          "en"
+          "en",
+          "fr"
         ],
         "publisher": {
           "@id": "https://rnds.app/#organization"
@@ -63,27 +76,56 @@
         "@type": "WebPage",
         "@id": "https://rnds.app/fr/#webpage",
         "url": "https://rnds.app/fr/",
+        "name": "RNDS · Timer de boxe et app des sports de combat",
         "inLanguage": "fr",
         "isPartOf": {
           "@id": "https://rnds.app/#website"
         },
         "about": {
-          "@id": "https://rnds.app/fr/#app"
+          "@id": "https://rnds.app/#app"
         }
       },
       {
         "@type": "MobileApplication",
-        "@id": "https://rnds.app/fr/#app",
+        "@id": "https://rnds.app/#app",
         "name": "RNDS",
-        "alternateName": "RNDS: Fight Timer & Training",
-        "url": "https://rnds.app/fr/",
-        "description": "Timer de rounds, journal d’entraînement, runs et prépa pour tous les sports de combat. iPhone et Apple Watch, gratuit et sans publicité.",
+        "alternateName": [
+          "RNDS: Fight Timer & Training",
+          "RNDS: Chrono Boxe & Combat"
+        ],
+        "url": "https://rnds.app/",
+        "description": "Timer de rounds, sparring compté et journal d’entraînement pour la boxe, le muay-thaï, le kick-boxing, la savate, le MMA, la lutte et le JJB. iPhone et Apple Watch, gratuit et sans publicité.",
         "operatingSystem": "iOS 26, watchOS 26",
         "applicationCategory": "SportsApplication",
+        "availableOnDevice": "iPhone, Apple Watch",
         "downloadUrl": "https://apps.apple.com/app/rnds/id6819875092",
         "installUrl": "https://apps.apple.com/app/rnds/id6819875092",
-        "inLanguage": "fr",
+        "inLanguage": [
+          "en",
+          "fr",
+          "es",
+          "ja",
+          "pl",
+          "pt-BR"
+        ],
+        "datePublished": "2026-10-21",
+        "contentRating": "12+",
         "image": "https://rnds.app/img/og.jpg",
+        "screenshot": [
+          "https://rnds.app/img/ecrans/timer-rouge.webp",
+          "https://rnds.app/img/ecrans/sparring-live.webp",
+          "https://rnds.app/img/ecrans/semaine.webp"
+        ],
+        "featureList": [
+          "Timer de rounds : 1 à 15 rounds, repos réglable, formats classique, rythmé et libre",
+          "Bips et voix même écran verrouillé, sans couper la musique",
+          "Sparring compté rouge contre bleu, round par round",
+          "Journal d’entraînement par semaine, mois, année et sport",
+          "Apple Watch, Santé et ceinture cardio Bluetooth",
+          "Programmes de 3 à 6 semaines, du débutant à la prépa combat",
+          "Séances envoyées par le coach avec un lien",
+          "Commandes Siri pour piloter la séance avec les gants"
+        ],
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -97,6 +139,92 @@
         },
         "sameAs": [
           "https://apps.apple.com/app/rnds/id6819875092"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rnds.app/fr/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "C’est payant ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. RNDS est gratuit, sans publicité et sans achat dans l’app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Je ne fais pas de boxe anglaise, l’app me sert ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Tu choisis ton sport à chaque séance : boxe anglaise, muay-thaï, kick-boxing, boxe française, MMA, lutte ou JJB. Les rounds se règlent de 1 à 15, avec la durée et le repos que tu veux, et ton journal range tes séances par sport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Je débute, c’est pour moi ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Le programme Fondations shadow part de la garde et des déplacements, trois séances par semaine pendant quatre semaines, sans matériel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il créer un compte ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, en 30 secondes : ton e-mail (tu reçois un code à 6 chiffres, pas de mot de passe) ou « Continuer avec Apple ». C’est ce qui te permet de retrouver ton compte si tu changes d’iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "RNDS marche sans Apple Watch ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, tout fonctionne avec l’iPhone seul. Pour voir ton cardio pendant la séance, il te faut une Apple Watch ou une ceinture cardio Bluetooth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le timer sonne-t-il écran verrouillé ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Les bips et la voix continuent quand l’écran est verrouillé, et le round en cours y reste affiché."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "RNDS peut-il compter mes coups ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, en bêta. Pose ton iPhone face à toi : en shadow, la caméra compte tes directs, crochets et uppercuts. En sparring, elle peut compter les coups qui touchent, et tu corriges le score d’un geste. C’est une estimation, calculée sur l’iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Peut-on piloter le timer avec les gants ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, avec Siri. Dis « Dis Siri, lance une séance avec RNDS » pour démarrer le timer avec tes derniers réglages. Siri sait aussi mettre en pause, reprendre, passer au round suivant, te dire le temps restant et terminer la séance. Avec des AirPods, il t’entend même pendant le sac."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où sont mes données ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ton journal est sur ton iPhone, avec une copie privée qui sert de sauvegarde. Ce que voient tes partenaires dans la partie Social, c’est toi qui le choisis. Tout est détaillé dans la politique de confidentialité."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment supprimer mon compte ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dans l’app : Réglages, tout en bas, Supprimer mon compte. Tes données en ligne sont effacées avec lui."
+            }
+          }
         ]
       }
     ]
@@ -131,7 +259,7 @@
   <section class="heros" id="top">
     <picture class="heros__photo">
       <source media="(max-width: 700px)" srcset="/img/photos/salle-1100.webp">
-      <img src="/img/photos/salle.webp" width="2400" height="1345" alt="" fetchpriority="high">
+      <img src="/img/photos/salle.webp" srcset="/img/photos/salle-1100.webp 1100w, /img/photos/salle.webp 2400w" sizes="100vw" width="2400" height="1345" alt="" fetchpriority="high">
     </picture>
     <div class="heros__texte">
       <h1 class="titre titre--xl">Chaque round compte. <span>Timer de boxe et journal des sports de combat.</span></h1>
@@ -148,7 +276,7 @@
       </div>
     </div>
     <div class="heros__tel">
-      <div class="tel"><div class="tel__corps"><img src="/img/ecrans/timer-rouge.webp" width="900" height="1957" alt="Le timer de RNDS en plein round (en anglais) : séance au sac, round 1 sur 6, 2:25 sur le cadran rouge, puis 1:00 de repos."><span class="tel__bouton"></span></div></div>
+      <div class="tel"><div class="tel__corps"><img src="/img/ecrans/timer-rouge.webp" srcset="/img/ecrans/timer-rouge-450.webp 450w, /img/ecrans/timer-rouge.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" fetchpriority="high" alt="Le timer de RNDS en plein round (en anglais) : séance au sac, round 1 sur 6, 2:25 sur le cadran rouge, puis 1:00 de repos."><span class="tel__bouton"></span></div></div>
     </div>
     <p class="heros__pastille">7 sports · gratuit · sans pub</p>
   </section>
@@ -161,16 +289,16 @@
   <!-- Bande de photos -->
   <section class="bande" aria-label="Les sports de combat de RNDS">
     <ul class="bande__piste">
-      <li><img src="/img/photos/boxe.webp" width="800" height="1258" alt="Un boxeur frappe le sac." loading="lazy"><span>Boxe anglaise</span></li>
-      <li><img src="/img/photos/muaythai.webp" width="736" height="736" alt="Un genou sauté dans le sac." loading="lazy"><span>Muay-thaï</span></li>
-      <li><img src="/img/photos/jjb.webp" width="800" height="1197" alt="Une projection en kimono sur le tatami." loading="lazy"><span>JJB</span></li>
-      <li><img src="/img/photos/ombre.webp" width="787" height="1400" alt="Un boxeur en shadow, en contre-jour." loading="lazy"><span>Shadow</span></li>
-      <li><img src="/img/photos/mma.webp" width="800" height="1000" alt="Deux combattants au sol, en MMA." loading="lazy"><span>MMA</span></li>
-      <li><img src="/img/photos/course.webp" width="800" height="1200" alt="Un coureur dans le brouillard." loading="lazy"><span>Footing</span></li>
+      <li><img src="/img/photos/boxe.webp" srcset="/img/photos/boxe-400.webp 400w, /img/photos/boxe.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1258" alt="Un boxeur frappe le sac." loading="lazy"><span>Boxe anglaise</span></li>
+      <li><img src="/img/photos/muaythai.webp" srcset="/img/photos/muaythai-400.webp 400w, /img/photos/muaythai.webp 736w" sizes="(max-width: 1000px) 188px, 263px" width="736" height="736" alt="Un genou sauté dans le sac." loading="lazy"><span>Muay-thaï</span></li>
+      <li><img src="/img/photos/jjb.webp" srcset="/img/photos/jjb-400.webp 400w, /img/photos/jjb.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1197" alt="Une projection en kimono sur le tatami." loading="lazy"><span>JJB</span></li>
+      <li><img src="/img/photos/ombre.webp" srcset="/img/photos/ombre-400.webp 400w, /img/photos/ombre.webp 787w" sizes="(max-width: 1000px) 150px, 210px" width="787" height="1400" alt="Un boxeur en shadow, en contre-jour." loading="lazy"><span>Shadow</span></li>
+      <li><img src="/img/photos/mma.webp" srcset="/img/photos/mma-400.webp 400w, /img/photos/mma.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1000" alt="Deux combattants au sol, en MMA." loading="lazy"><span>MMA</span></li>
+      <li><img src="/img/photos/course.webp" srcset="/img/photos/course-400.webp 400w, /img/photos/course.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1200" alt="Un coureur dans le brouillard." loading="lazy"><span>Footing</span></li>
       <li><img src="/img/photos/sac.webp" width="500" height="750" alt="Un sac de frappe devant une baie vitrée." loading="lazy"><span>Sac</span></li>
-      <li><img src="/img/photos/kick.webp" width="800" height="1000" alt="Deux combattants en mouvement, en kick-boxing." loading="lazy"><span>Kick-boxing</span></li>
-      <li><img src="/img/photos/sparring.webp" width="700" height="875" alt="Deux combattants face à face avant un sparring." loading="lazy"><span>Sparring</span></li>
-      <li><img src="/img/photos/traction.webp" width="800" height="1066" alt="Une traction contre un mur." loading="lazy"><span>Prépa</span></li>
+      <li><img src="/img/photos/kick.webp" srcset="/img/photos/kick-400.webp 400w, /img/photos/kick.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1000" alt="Deux combattants en mouvement, en kick-boxing." loading="lazy"><span>Kick-boxing</span></li>
+      <li><img src="/img/photos/sparring.webp" srcset="/img/photos/sparring-400.webp 400w, /img/photos/sparring.webp 700w" sizes="(max-width: 1000px) 150px, 210px" width="700" height="875" alt="Deux combattants face à face avant un sparring." loading="lazy"><span>Sparring</span></li>
+      <li><img src="/img/photos/traction.webp" srcset="/img/photos/traction-400.webp 400w, /img/photos/traction.webp 800w" sizes="(max-width: 1000px) 150px, 210px" width="800" height="1066" alt="Une traction contre un mur." loading="lazy"><span>Prépa</span></li>
     </ul>
   </section>
 
@@ -195,9 +323,9 @@
     </div>
     <div class="tel tel--onglets">
       <div class="tel__corps">
-        <img class="est-visible" data-ecran="p-seance" src="/img/ecrans/seance.webp" width="900" height="1957" alt="Écran Ta séance (en anglais) : boxe anglaise, shadow, format classique, 6 rounds de 3:00." loading="lazy">
-        <img data-ecran="p-round" src="/img/ecrans/timer-garde.webp" width="900" height="1957" alt="Le timer sur fond noir (en anglais) : séance au sac, round 1 sur 6, le round de 3:00 démarre." loading="lazy">
-        <img data-ecran="p-bilan" src="/img/ecrans/semaine.webp" width="900" height="1957" alt="Écran Ta semaine (en anglais) : rounds jour par jour, 8 séances, 4 h 38 d’entraînement, 8 jours de série et un cardio de 64 BPM." loading="lazy">
+        <img class="est-visible" data-ecran="p-seance" src="/img/ecrans/seance.webp" srcset="/img/ecrans/seance-450.webp 450w, /img/ecrans/seance.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Écran Ta séance (en anglais) : boxe anglaise, shadow, format classique, 6 rounds de 3:00." loading="lazy">
+        <img data-ecran="p-round" src="/img/ecrans/timer-garde.webp" srcset="/img/ecrans/timer-garde-450.webp 450w, /img/ecrans/timer-garde.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Le timer sur fond noir (en anglais) : séance au sac, round 1 sur 6, le round de 3:00 démarre." loading="lazy">
+        <img data-ecran="p-bilan" src="/img/ecrans/semaine.webp" srcset="/img/ecrans/semaine-450.webp 450w, /img/ecrans/semaine.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Écran Ta semaine (en anglais) : rounds jour par jour, 8 séances, 4 h 38 d’entraînement, 8 jours de série et un cardio de 64 BPM." loading="lazy">
         <span class="tel__bouton"></span>
       </div>
     </div>
@@ -274,10 +402,10 @@
         <img class="autour__photo" src="/img/photos/traction.webp" width="800" height="1066" alt="" loading="lazy">
         <div class="tel tel--autour">
           <div class="tel__corps">
-            <img class="est-visible" data-ecran="camp" src="/img/ecrans/camp.webp" width="900" height="1957" alt="Écran Camp (en anglais) : programme Fight camp en semaine 2 sur 6, prochaine séance au sac, poids, eau et 1240 calories sur 2 400." loading="lazy">
-            <img data-ecran="sommeil" src="/img/ecrans/sommeil.webp" width="900" height="1957" alt="Écran Sommeil (en anglais) : pas encore de nuit, bouton Je vais dormir, sieste, réveil et toutes tes nuits." loading="lazy">
-            <img data-ecran="nutrition" src="/img/ecrans/nutrition.webp" width="900" height="1957" alt="Écran Nutrition (en anglais) : 1240 calories sur 2 400, protéines, glucides et lipides, et ajout d’un plat par photo." loading="lazy">
-            <img data-ecran="run-analyse" src="/img/ecrans/run-analyse.webp" width="900" height="1957" alt="Analyse d’un run de 6 km en 29:23 (en anglais) : allure moyenne de 4:54 au km et 154 BPM de moyenne." loading="lazy">
+            <img class="est-visible" data-ecran="camp" src="/img/ecrans/camp.webp" srcset="/img/ecrans/camp-450.webp 450w, /img/ecrans/camp.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Écran Camp (en anglais) : programme Fight camp en semaine 2 sur 6, prochaine séance au sac, poids, eau et 1240 calories sur 2 400." loading="lazy">
+            <img data-ecran="sommeil" src="/img/ecrans/sommeil.webp" srcset="/img/ecrans/sommeil-450.webp 450w, /img/ecrans/sommeil.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Écran Sommeil (en anglais) : pas encore de nuit, bouton Je vais dormir, sieste, réveil et toutes tes nuits." loading="lazy">
+            <img data-ecran="nutrition" src="/img/ecrans/nutrition.webp" srcset="/img/ecrans/nutrition-450.webp 450w, /img/ecrans/nutrition.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Écran Nutrition (en anglais) : 1240 calories sur 2 400, protéines, glucides et lipides, et ajout d’un plat par photo." loading="lazy">
+            <img data-ecran="run-analyse" src="/img/ecrans/run-analyse.webp" srcset="/img/ecrans/run-analyse-450.webp 450w, /img/ecrans/run-analyse.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="Analyse d’un run de 6 km en 29:23 (en anglais) : allure moyenne de 4:54 au km et 154 BPM de moyenne." loading="lazy">
             <span class="tel__bouton"></span>
           </div>
         </div>
@@ -333,7 +461,7 @@
   <section class="sports" aria-labelledby="sports-titre">
     <div class="sports__tete">
       <h2 class="sports__titre" id="sports-titre">Sept sports. <span>Un seul timer.</span></h2>
-      <p class="sports__liste">Boxe anglaise, muay-thaï, kick-boxing, boxe française, MMA, lutte et JJB.</p>
+      <p class="sports__liste"><a href="/timer-boxe/">Boxe anglaise</a>, <a href="/timer-muay-thai/">muay-thaï</a>, kick-boxing, boxe française, <a href="/timer-mma/">MMA</a>, lutte et JJB.</p>
     </div>
     <ul class="sports__photos">
       <li><img src="/img/photos/boxe.webp" width="800" height="1258" alt="Un boxeur frappe le sac." loading="lazy"><span>Boxe anglaise</span></li>
@@ -369,15 +497,15 @@
     </div>
     <div class="carrousel" data-carrousel>
       <ul class="carrousel__piste">
-        <li data-legende="Accueil&nbsp;: tes rounds de la semaine face à ton objectif."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/accueil.webp" width="900" height="1957" alt="Écran Accueil (en anglais) : 42 rounds sur 30 cette semaine, objectif atteint, bouton Lancer une séance et accès au Run." loading="lazy"></div></div></li>
-        <li data-legende="Le timer, lisible depuis le sac."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/timer-rond.webp" width="900" height="1957" alt="Le timer sur fond rouge (en anglais) : séance au sac, round 1 sur 6, 2:46, puis 1:00 de repos." loading="lazy"></div></div></li>
-        <li data-legende="Le sparring compté en direct, rouge contre bleu."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-live.webp" width="900" height="1957" alt="Sparring de muay-thaï compté en direct (en anglais) : round 2 sur 5, 16 touches contre 10, avec les boutons poing, pied, genou et coude." loading="lazy"></div></div></li>
-        <li data-legende="Le résultat du sparring, round par round."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-resultat.webp" width="900" height="1957" alt="Résultat d’un sparring (en anglais) : 8 rounds de 3:00 en 31:00, 387 kcal, et Marc gagne 57 à 43 aux touches." loading="lazy"></div></div></li>
-        <li data-legende="En lutte, de 1 à 5&nbsp;points selon la prise."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-lutte.webp" width="900" height="1957" alt="Randori de lutte compté en direct (en anglais) : round 2 sur 5, 15 points contre 4, avec les boutons de +1 à +5." loading="lazy"></div></div></li>
-        <li data-legende="Ton run, avec ta courbe cardio et tes zones."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/run-cardio.webp" width="900" height="1957" alt="Détail d’un run (en anglais) : 29:23 à 4:53 au km, 408 kcal, cardio moyen de 154 BPM et max de 163." loading="lazy"></div></div></li>
-        <li data-legende="Ta séance en story, prête à poster."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/story-sparring.webp" width="900" height="1957" alt="Éditeur de story (en anglais) : un sparring gagné 57 à 43, avec plusieurs modèles au choix." loading="lazy"></div></div></li>
-        <li data-legende="Les défis et le duel de la semaine."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/defis.webp" width="900" height="1957" alt="Onglet Défis (en anglais) : défi en cours à 48 rounds sur 100 en 7 jours, et duel de la semaine à 42 contre 23." loading="lazy"></div></div></li>
-        <li data-legende="Ton mois, ton record et le détail par sport."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/journal.webp" width="900" height="1957" alt="Écran Toi (en anglais) : 8 rounds en novembre, record de 150 rounds et le détail par sport." loading="lazy"></div></div></li>
+        <li data-legende="Accueil&nbsp;: tes rounds de la semaine face à ton objectif."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/accueil.webp" srcset="/img/ecrans/accueil-450.webp 450w, /img/ecrans/accueil.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Écran Accueil (en anglais) : 42 rounds sur 30 cette semaine, objectif atteint, bouton Lancer une séance et accès au Run." loading="lazy"></div></div></li>
+        <li data-legende="Le timer, lisible depuis le sac."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/timer-rond.webp" srcset="/img/ecrans/timer-rond-450.webp 450w, /img/ecrans/timer-rond.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Le timer sur fond rouge (en anglais) : séance au sac, round 1 sur 6, 2:46, puis 1:00 de repos." loading="lazy"></div></div></li>
+        <li data-legende="Le sparring compté en direct, rouge contre bleu."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-live.webp" srcset="/img/ecrans/sparring-live-450.webp 450w, /img/ecrans/sparring-live.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Sparring de muay-thaï compté en direct (en anglais) : round 2 sur 5, 16 touches contre 10, avec les boutons poing, pied, genou et coude." loading="lazy"></div></div></li>
+        <li data-legende="Le résultat du sparring, round par round."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-resultat.webp" srcset="/img/ecrans/sparring-resultat-450.webp 450w, /img/ecrans/sparring-resultat.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Résultat d’un sparring (en anglais) : 8 rounds de 3:00 en 31:00, 387 kcal, et Marc gagne 57 à 43 aux touches." loading="lazy"></div></div></li>
+        <li data-legende="En lutte, de 1 à 5&nbsp;points selon la prise."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/sparring-lutte.webp" srcset="/img/ecrans/sparring-lutte-450.webp 450w, /img/ecrans/sparring-lutte.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Randori de lutte compté en direct (en anglais) : round 2 sur 5, 15 points contre 4, avec les boutons de +1 à +5." loading="lazy"></div></div></li>
+        <li data-legende="Ton run, avec ta courbe cardio et tes zones."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/run-cardio.webp" srcset="/img/ecrans/run-cardio-450.webp 450w, /img/ecrans/run-cardio.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Détail d’un run (en anglais) : 29:23 à 4:53 au km, 408 kcal, cardio moyen de 154 BPM et max de 163." loading="lazy"></div></div></li>
+        <li data-legende="Ta séance en story, prête à poster."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/story-sparring.webp" srcset="/img/ecrans/story-sparring-450.webp 450w, /img/ecrans/story-sparring.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Éditeur de story (en anglais) : un sparring gagné 57 à 43, avec plusieurs modèles au choix." loading="lazy"></div></div></li>
+        <li data-legende="Les défis et le duel de la semaine."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/defis.webp" srcset="/img/ecrans/defis-450.webp 450w, /img/ecrans/defis.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Onglet Défis (en anglais) : défi en cours à 48 rounds sur 100 en 7 jours, et duel de la semaine à 42 contre 23." loading="lazy"></div></div></li>
+        <li data-legende="Ton mois, ton record et le détail par sport."><div class="tel"><div class="tel__corps"><img src="/img/ecrans/journal.webp" srcset="/img/ecrans/journal-450.webp 450w, /img/ecrans/journal.webp 900w" sizes="(max-width: 1000px) 210px, (max-width: 1380px) 21vw, 290px" width="900" height="1957" alt="Écran Toi (en anglais) : 8 rounds en novembre, record de 150 rounds et le détail par sport." loading="lazy"></div></div></li>
       </ul>
       <div class="carrousel__pied">
         <button class="fleche fleche--retour" data-carrousel-pas="-1" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#fleche"/></svg></button>
@@ -459,6 +587,7 @@
         <details><summary>Faut-il créer un compte&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui, en 30&nbsp;secondes&nbsp;: ton e-mail (tu reçois un code à 6 chiffres, pas de mot de passe) ou «&nbsp;Continuer avec Apple&nbsp;». C’est ce qui te permet de retrouver ton compte si tu changes d’iPhone.</p></details>
         <details><summary>RNDS marche sans Apple Watch&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui, tout fonctionne avec l’iPhone seul. Pour voir ton cardio pendant la séance, il te faut une Apple Watch ou une ceinture cardio Bluetooth.</p></details>
         <details><summary>Le timer sonne-t-il écran verrouillé&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui. Les bips et la voix continuent quand l’écran est verrouillé, et le round en cours y reste affiché.</p></details>
+        <details><summary>RNDS peut-il compter mes coups&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui, en bêta. Pose ton iPhone face à toi&nbsp;: en shadow, la caméra compte tes directs, crochets et uppercuts. En sparring, elle peut compter les coups qui touchent, et tu corriges le score d’un geste. C’est une estimation, calculée sur l’iPhone.</p></details><details><summary>Peut-on piloter le timer avec les gants&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Oui, avec Siri. Dis «&nbsp;Dis Siri, lance une séance avec RNDS&nbsp;» pour démarrer le timer avec tes derniers réglages. Siri sait aussi mettre en pause, reprendre, passer au round suivant, te dire le temps restant et terminer la séance. Avec des AirPods, il t’entend même pendant le sac.</p></details>
         <details><summary>Où sont mes données&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ton journal est sur ton iPhone, avec une copie privée qui sert de sauvegarde. Ce que voient tes partenaires dans la partie Social, c’est toi qui le choisis. Tout est détaillé dans la <a href="/confidentialite.html">politique de confidentialité</a>.</p></details>
         <details><summary>Comment supprimer mon compte&#8239;?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Dans l’app&nbsp;: Réglages, tout en bas, Supprimer mon compte. Tes données en ligne sont effacées avec lui.</p></details>
       </div>
@@ -481,7 +610,7 @@
         </div>
         <div class="final__visuel">
           <img class="final__photo" src="/img/photos/ombre.webp" width="787" height="1400" alt="" loading="lazy">
-          <div class="tel tel--final"><div class="tel__corps"><img src="/img/ecrans/accueil.webp" width="900" height="1957" alt="" loading="lazy"><span class="tel__bouton"></span></div></div>
+          <div class="tel tel--final"><div class="tel__corps"><img src="/img/ecrans/accueil.webp" srcset="/img/ecrans/accueil-450.webp 450w, /img/ecrans/accueil.webp 900w" sizes="(max-width: 1100px) 260px, 330px" width="900" height="1957" alt="" loading="lazy"><span class="tel__bouton"></span></div></div>
           <p class="final__bulle final__bulle--a">7 sports</p>
           <p class="final__bulle final__bulle--b">Sans pub</p>
         </div>
@@ -501,7 +630,7 @@
       <div class="pied__cols">
         <div>
           <p class="pied__titre">L’app</p>
-          <ul><li><a href="#appli">Timer</a></li><li><a href="#salle">Sparring</a></li><li><a href="#camp">Camp</a></li><li><a href="#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li></ul>
+          <ul><li><a href="#appli">Timer</a></li><li><a href="#salle">Sparring</a></li><li><a href="#camp">Camp</a></li><li><a href="#avis">Avis</a></li><li><a href="/timer-boxe/">Timer en ligne</a></li><li><a href="/meilleure-app-timer-boxe/">Comparatif des apps</a></li></ul>
         </div>
         <div>
           <p class="pied__titre">Infos</p>
@@ -509,7 +638,7 @@
         </div>
         <div>
           <p class="pied__titre">Contact</p>
-          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
+          <ul><li><a href="mailto:hello.rnds@gmail.com">hello.rnds@gmail.com</a></li><li><a href="https://www.instagram.com/rnds.app/" rel="me">Instagram</a></li><li><a href="https://www.tiktok.com/@rnds.fight.app" rel="me">TikTok</a></li><li><a href="#partenaires">Partenaires</a></li><li>Lyon, France</li></ul>
         </div>
       </div>
     </div>
