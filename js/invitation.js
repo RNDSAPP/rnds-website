@@ -24,12 +24,12 @@
   }) : {};
   const t0 = en ? {
     tete: pseudo, titre: 'invites you to RNDS.', lede: 'A round timer and training journal for combat sports, where you can follow their sessions.',
-    appareils: 'On iPhone and Apple Watch.', decouvrir: 'See the app', bientot: 'Free on the App Store',
+    appareils: 'On iPhone and Apple Watch.', decouvrir: 'See the app', bientot: 'On the App Store',
     aide: `Once the app is installed, search for ${pseudo} in Social › Friends to follow them.`,
     badge: '/img/badges/app-store-en-us.svg', badgeAlt: 'Download on the App Store', badgeW: 144, accueil: '/', page: `${pseudo} · Invitation · RNDS`
   } : {
     tete: pseudo, titre: 't’invite sur RNDS.', lede: 'Un timer de rounds et un journal d’entraînement pour les sports de combat, où tu pourras suivre ses séances.',
-    appareils: 'Sur iPhone et Apple Watch.', decouvrir: 'Voir l’app', bientot: 'Gratuit sur l’App Store',
+    appareils: 'Sur iPhone et Apple Watch.', decouvrir: 'Voir l’app', bientot: 'Sur l’App Store',
     aide: `Une fois l’app installée, cherche ${pseudo} dans Social › Amis pour le suivre.`,
     badge: '/img/badges/app-store-fr-fr.svg', badgeAlt: 'Télécharger dans l’App Store', badgeW: 152, accueil: '/fr/', page: `${pseudo} · Invitation · RNDS`
   };

@@ -1,11 +1,11 @@
 # RNDS: Fight Timer & Training
 
-> RNDS is a free iPhone and Apple Watch app for combat sports: a round timer, scored sparring and a training journal for boxing, Muay Thai, kickboxing, savate, MMA, wrestling and BJJ. No ads, no in-app purchases. Made in Lyon, France, by a boxer. On the French App Store it is called "RNDS: Chrono Boxe & Combat". Not to be confused with other apps named "Rounds".
+> RNDS is an iPhone and Apple Watch app for combat sports: a round timer, scored sparring and a training journal for boxing, Muay Thai, kickboxing, savate, MMA, wrestling and BJJ. No ads. Made in Lyon, France, by a boxer. On the French App Store it is called "RNDS: Chrono Boxe & Combat". Not to be confused with other apps named "Rounds".
 
 - Round timer: 1 to 15 rounds, adjustable round length and rest; classic, rhythm (random beeps, called combos) and open formats. Beeps and voice at the start, the end and 10 seconds before the end, even with the screen locked, without stopping music. Lock Screen and Dynamic Island.
 - Session types: bag, shadow, sparring, pads, jump rope, open.
 - Scored sparring: red vs blue, round by round, scored by a judge on the phone, by the camera when the iPhone is set down, or both.
-- Punch counter (beta): with the iPhone set down, the camera counts straight punches, hooks and uppercuts in shadowboxing. The estimate is computed on the iPhone.
+- Punch counter (beta): with the iPhone set down, the camera counts straight punches, hooks and uppercuts in shadowboxing. The estimate is computed on the iPhone. Part of the Filmed mode subscription.
 - Siri: start, pause, resume, skip to the next round, hear the time left and end the session by voice, gloves on ("Hey Siri, start a session with RNDS").
 - Training journal by week, month, year and sport; shareable 9:16 stories with real numbers.
 - Camp: program, weigh-in, weight, sleep, meals, water. GPS runs with pace, intervals and heart rate zones.
@@ -13,7 +13,7 @@
 - Coach: sessions sent to athletes by link; athletes send back a weekly recap.
 - Apple Watch and Apple Health; Bluetooth heart rate strap without a watch. Requires iOS 26 and watchOS 26.
 - Languages: English, French, Spanish, Japanese, Polish, Portuguese (Brazil).
-- Price: free. App Store: https://apps.apple.com/app/rnds/id6819875092
+- Price: the timer, journal, judge-scored sparring and the rest of the app can be used at no cost. Filmed mode (the camera measures your technique and counts your strikes) is a monthly auto-renewing subscription, 4.99 EUR per month in France. App Store: https://apps.apple.com/app/rnds/id6819875092
 
 ## Pages
 - [Home](https://rnds.app/): what the app does, FAQ
